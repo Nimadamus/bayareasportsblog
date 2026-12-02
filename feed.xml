@@ -6,8 +6,17 @@
   <description>Every Bay Area team, argued about properly. The 49ers, Warriors, Giants, A's and Sharks, written by a fan, not a network.</description>
   <language>en-us</language>
   <copyright>Copyright 2026 Bay Area Sports Blog</copyright>
-  <lastBuildDate>Mon, 30 Nov 2026 01:01:16 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 03:54:06 +0000</lastBuildDate>
   <atom:link href="https://bayareasportsblog.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>At 10 and 1, the 49ers Don&#39;t Need to Rush Brock Purdy Back</title>
+    <link>https://bayareasportsblog.com/articles/49ers-purdy-ankle-no-rush-ten-and-one-mac-jones-giants.html</link>
+    <guid isPermaLink="true">https://bayareasportsblog.com/articles/49ers-purdy-ankle-no-rush-ten-and-one-mac-jones-giants.html</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <category>49ers</category>
+    <description>The 49ers are 10 and 1, Purdy&#39;s ankle hasn&#39;t cleared yet, and Mac Jones just won from 14 down. Why the careful call on Brock is the right one.</description>
+    <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-purdy-ankle-no-rush-ten-and-one-mac-jones-giants.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>49ers 20, Seahawks 17: Nine Sacks, No Purdy, No Problem</title>
     <link>https://bayareasportsblog.com/articles/49ers-seahawks-20-17-comeback-mac-jones-nine-sacks.html</link>
@@ -95,7 +104,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/athletics-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>A&amp;#x27;s</category>
-    <description>A&#39;s injury report for Sun, Nov 29: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
+    <description>A&#39;s injury report for Mon, Nov 30: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/athletics-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -113,7 +122,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/giants-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Giants</category>
-    <description>Giants injury report for Sun, Nov 29: Harrison Bader (out), Randy Rodriguez (out) and 10 more. Status and expected return for each.</description>
+    <description>Giants injury report for Mon, Nov 30: Harrison Bader (out), Randy Rodriguez (out) and 10 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/giants-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -122,7 +131,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/raiders-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Raiders</category>
-    <description>Raiders injury report for Sun, Nov 29: Dont&#39;e Thornton Jr. (out), JJ Pegues (out) and 11 more. Status and expected return for each.</description>
+    <description>Raiders injury report for Mon, Nov 30: Brock Bowers (out), JJ Pegues (out) and 13 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/raiders-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -131,7 +140,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/sharks-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Sharks</category>
-    <description>Sharks injury report for Sun, Nov 29: Jacob Trouba (day to day), Kiefer Sherwood (injured reserve) and 3 more. Status and expected return for each.</description>
+    <description>Sharks injury report for Mon, Nov 30: Jacob Trouba (day to day), Kiefer Sherwood (injured reserve) and 3 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/sharks-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -358,15 +367,6 @@
     <category>Warriors</category>
     <description>Down 25 to the Lakers, Steph Curry dropped Luka Doncic, hit the three, and scored 31 in a 112 to 95 comeback. At 38 he is averaging 29.2 a night.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/steph-curry-age-38-drops-luka-doncic-warriors-comeback-lakers.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Garrett Wilson to the 49ers? It&#39;s Just the Internet Talking.</title>
-    <link>https://bayareasportsblog.com/articles/49ers-garrett-wilson-trade-rumors-seahawks-quenton-nelson.html</link>
-    <guid isPermaLink="true">https://bayareasportsblog.com/articles/49ers-garrett-wilson-trade-rumors-seahawks-quenton-nelson.html</guid>
-    <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    <category>49ers</category>
-    <description>The Garrett Wilson to San Francisco rumors are all noise so far. Buckner was probably the big move. Meanwhile Seattle went and got Quenton Nelson.</description>
-    <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-garrett-wilson-trade-rumors-seahawks-quenton-nelson.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
