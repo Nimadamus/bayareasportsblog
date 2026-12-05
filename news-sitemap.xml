@@ -2,25 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://bayareasportsblog.com/articles/49ers-purdy-ankle-no-rush-ten-and-one-mac-jones-giants.html</loc>
+    <loc>https://bayareasportsblog.com/articles/49ers-giants-week-13-preview-purdy-back-deebo-out-metlife.html</loc>
     <news:news>
       <news:publication>
         <news:name>Bay Area Sports Blog</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>At 10 and 1, the 49ers Don't Need to Rush Brock Purdy Back</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bayareasportsblog.com/articles/49ers-seahawks-20-17-comeback-mac-jones-nine-sacks.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Bay Area Sports Blog</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>49ers 20, Seahawks 17: Nine Sacks, No Purdy, No Problem</news:title>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>49ers at Giants Preview: Purdy Is Back, Deebo Isn't</news:title>
     </news:news>
   </url>
 </urlset>

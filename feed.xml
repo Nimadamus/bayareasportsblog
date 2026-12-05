@@ -6,8 +6,17 @@
   <description>Every Bay Area team, argued about properly. The 49ers, Warriors, Giants, A's and Sharks, written by a fan, not a network.</description>
   <language>en-us</language>
   <copyright>Copyright 2026 Bay Area Sports Blog</copyright>
-  <lastBuildDate>Wed, 02 Dec 2026 04:00:37 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 00:58:37 +0000</lastBuildDate>
   <atom:link href="https://bayareasportsblog.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>49ers at Giants Preview: Purdy Is Back, Deebo Isn&#39;t</title>
+    <link>https://bayareasportsblog.com/articles/49ers-giants-week-13-preview-purdy-back-deebo-out-metlife.html</link>
+    <guid isPermaLink="true">https://bayareasportsblog.com/articles/49ers-giants-week-13-preview-purdy-back-deebo-out-metlife.html</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <category>49ers</category>
+    <description>The 49ers are 10 and 1 and heading to MetLife with Brock Purdy expected back, Deebo Samuel out, and a playoff rivalry with the Giants that never behaves.</description>
+    <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-giants-week-13-preview-purdy-back-deebo-out-metlife.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>At 10 and 1, the 49ers Don&#39;t Need to Rush Brock Purdy Back</title>
     <link>https://bayareasportsblog.com/articles/49ers-purdy-ankle-no-rush-ten-and-one-mac-jones-giants.html</link>
@@ -104,7 +113,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/athletics-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>A&amp;#x27;s</category>
-    <description>A&#39;s injury report for Tue, Dec 1: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
+    <description>A&#39;s injury report for Fri, Dec 4: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/athletics-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -122,7 +131,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/giants-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Giants</category>
-    <description>Giants injury report for Tue, Dec 1: Rafael Devers (out), Harrison Bader (out) and 10 more. Status and expected return for each.</description>
+    <description>Giants injury report for Fri, Dec 4: Rowan Wick (out), Nick Mears (out) and 13 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/giants-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -131,7 +140,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/raiders-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Raiders</category>
-    <description>Raiders injury report for Tue, Dec 1: Darrell Luter Jr. (out), JJ Pegues (out) and 11 more. Status and expected return for each.</description>
+    <description>Raiders injury report for Fri, Dec 4: Darrell Luter Jr. (out), JJ Pegues (out) and 11 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/raiders-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -140,7 +149,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/sharks-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Sharks</category>
-    <description>Sharks injury report for Tue, Dec 1: Kiefer Sherwood (injured reserve), Igor Chernyshov (injured reserve) and 2 more. Status and expected return for each.</description>
+    <description>Sharks injury report for Fri, Dec 4: Igor Chernyshov (injured reserve), Quentin Musty (injured reserve) and 1 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/sharks-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -358,15 +367,6 @@
     <category>Warriors</category>
     <description>Yaxel Lendeborg dropped 37 on the Clippers with Steph and Draymond sitting. Four straight wins, and Curry at 38 finally has a kid who can carry a night.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/warriors-yaxel-lendeborg-is-the-truth-37-clippers-steph-knows.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Steph Curry Is 38 and He Just Put Luka on the Floor</title>
-    <link>https://bayareasportsblog.com/articles/steph-curry-age-38-drops-luka-doncic-warriors-comeback-lakers.html</link>
-    <guid isPermaLink="true">https://bayareasportsblog.com/articles/steph-curry-age-38-drops-luka-doncic-warriors-comeback-lakers.html</guid>
-    <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    <category>Warriors</category>
-    <description>Down 25 to the Lakers, Steph Curry dropped Luka Doncic, hit the three, and scored 31 in a 112 to 95 comeback. At 38 he is averaging 29.2 a night.</description>
-    <enclosure url="https://bayareasportsblog.com/assets/img/cards/steph-curry-age-38-drops-luka-doncic-warriors-comeback-lakers.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
