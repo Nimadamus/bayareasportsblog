@@ -6,8 +6,17 @@
   <description>Every Bay Area team, argued about properly. The 49ers, Warriors, Giants, A's and Sharks, written by a fan, not a network.</description>
   <language>en-us</language>
   <copyright>Copyright 2026 Bay Area Sports Blog</copyright>
-  <lastBuildDate>Mon, 07 Dec 2026 03:20:55 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 03:41:46 +0000</lastBuildDate>
   <atom:link href="https://bayareasportsblog.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Steph Curry Is Almost Back, and the Warriors Sank Without Him</title>
+    <link>https://bayareasportsblog.com/articles/steph-curry-return-warriors-without-him-trade-deadline.html</link>
+    <guid isPermaLink="true">https://bayareasportsblog.com/articles/steph-curry-return-warriors-without-him-trade-deadline.html</guid>
+    <pubDate>Mon, 07 Dec 2026 03:41:46 +0000</pubDate>
+    <category>Warriors</category>
+    <description>Steph Curry is expected back Monday after nine games out. The Warriors went 3 and 6 without him, and I think they go big at the trade deadline.</description>
+    <enclosure url="https://bayareasportsblog.com/assets/img/cards/steph-curry-return-warriors-without-him-trade-deadline.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>49ers 33, Giants 23: Purdy for MVP, Buckner&#39;s Payback</title>
     <link>https://bayareasportsblog.com/articles/49ers-giants-33-23-purdy-mvp-buckner-montana-payback.html</link>
@@ -358,15 +367,6 @@
     <category>49ers</category>
     <description>Mac Jones trade rumors are back with the deadline on November 10. The 49ers are 6 and 1, Purdy is healthy, and the best backup in football should stay put.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-mac-jones-trade-rumors-keep-him.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Jauan Jennings Said No to Coming Home. That One Stings.</title>
-    <link>https://bayareasportsblog.com/articles/49ers-jauan-jennings-rejects-trade-stays-vikings.html</link>
-    <guid isPermaLink="true">https://bayareasportsblog.com/articles/49ers-jauan-jennings-rejects-trade-stays-vikings.html</guid>
-    <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-    <category>49ers</category>
-    <description>The 49ers and Vikings had a Jauan Jennings trade lined up. All he had to do was tell Shanahan and Lynch he wanted back. He said he&#39;d rather stay in Minnesota.</description>
-    <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-jauan-jennings-rejects-trade-stays-vikings.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
