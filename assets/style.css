@@ -871,3 +871,33 @@ a.dyn-card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:
 .cb-ban span{margin-top:6px;font-family:var(--cond);font-size:16px;font-weight:700}
 .article .cb-fig+p::first-letter,.article .cb-rack p::first-letter,.article .cb-rack+p::first-letter,.article .cb-table+p::first-letter,.article .cb-raft p::first-letter,.article .cb-raft+p::first-letter{float:none!important;font:inherit!important;color:inherit!important;margin:0!important;padding:0!important;letter-spacing:inherit!important;text-shadow:none!important}
 @media(max-width:520px){.cb-rack{padding:18px 16px}.cb-q{grid-template-columns:32px 1fr 52px;gap:8px}.cb-q div{gap:8px}.cb-q i{width:36px;height:36px}.cb-q b{font-size:15px}.cb-seat{padding:16px 14px}.cb-seat b{font-size:34px}.cb-raft{padding:18px 14px 22px}.cb-ban{gap:6px}.cb-ban div{height:calc(var(--n)*12px)}.cb-ban b{font-size:28px}.cb-ban span{font-size:14px}}
+/* ad: Anthony Davis trade column, paint ladder, stat tiles, trade slip, phone call */
+.ad-ladder{margin:28px 0;padding:22px 24px 20px;border-radius:14px;background:#0c0f15;border:1px solid var(--line)}
+.adl-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.adl-top b{font-family:var(--display);font-size:22px;font-weight:900;color:#fff}
+.adl-top span{font-family:var(--cond);font-size:15px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.adl-bar{position:relative;height:16px;margin:22px 0 8px;border-radius:8px;background:linear-gradient(90deg,#1d428a 0%,#2b3a55 60%,#5a2a2a 100%)}
+.adl-bar i{position:absolute;top:-8px;width:8px;height:32px;margin-left:-4px;border-radius:4px;background:#ffc72c;box-shadow:0 0 0 3px #0c0f15}
+.adl-ends{display:flex;justify-content:space-between;font-family:var(--cond);font-size:14px;font-weight:700;color:var(--muted)}
+.ad-ladder .adl-us{margin:14px 0 0;font-size:17px;color:#e6e9ef}
+.adl-us b{font-family:var(--display);font-size:30px;font-weight:900;color:#ffc72c;margin-right:8px}
+.ad-stat{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 26px}
+.ad-stat div{padding:16px 10px;border-radius:12px;background:#1d428a;text-align:center}
+.ad-stat b{display:block;font-family:var(--display);font-size:34px;font-weight:900;line-height:1;color:#fff}
+.ad-stat span{display:block;margin-top:8px;font-family:var(--cond);font-size:15px;font-weight:700;color:#c4d3ee;text-transform:uppercase;letter-spacing:.04em}
+.ad-slip{margin:26px 0;border:2px dashed #59616f;border-radius:14px;overflow:hidden}
+.ads-head{padding:12px 18px;background:#161b24;font-family:var(--cond);font-size:15px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.ads-cols{display:grid;grid-template-columns:1fr 1fr}
+.ads-col{padding:18px 20px}
+.ads-col span{display:block;margin-bottom:10px;font-family:var(--cond);font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.ads-col .adr{margin:0 0 8px;font-size:16px;line-height:1.4;color:#e6e9ef}
+.ads-col .adr b{display:block;font-family:var(--display);font-size:22px;font-weight:900}
+.ads-col.ads-get{background:#ffc72c}.ads-get .adr,.ads-get span{color:#13233f}
+.ads-foot{padding:12px 18px;border-top:1px solid var(--line);font-size:15px;font-style:italic;color:var(--muted)}
+.ad-qa{margin:26px 0;padding:8px 0;border-left:4px solid #ffc72c}
+.article .ad-qa p{margin:0;padding:10px 0 10px 18px;font-size:17px;line-height:1.5}
+.article .ad-qa .adq{color:var(--muted)}.article .ad-qa .ada{color:#fff;font-weight:700}
+.ad-qa span{display:inline-block;min-width:96px;margin-right:8px;font-family:var(--cond);font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#8fa8d3}
+.ad-qa .ada span{color:#ffc72c}
+.article .ad-ladder p::first-letter,.article .ad-ladder+p::first-letter,.article .ad-stat+p::first-letter,.article .ad-slip p::first-letter,.article .ad-slip+p::first-letter,.article .ad-qa p::first-letter,.article .ad-qa+p::first-letter{float:none!important;font:inherit!important;color:inherit!important;margin:0!important;padding:0!important;letter-spacing:inherit!important;text-shadow:none!important}
+@media(max-width:520px){.ad-ladder{padding:18px 16px}.adl-top b{font-size:19px}.ad-stat{grid-template-columns:1fr 1fr}.ad-stat b{font-size:30px}.ads-cols{grid-template-columns:1fr}.ad-qa span{display:block;margin-bottom:2px}}
