@@ -2,36 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://bayareasportsblog.com/articles/49ers-giants-33-23-purdy-mvp-buckner-montana-payback.html</loc>
+    <loc>https://bayareasportsblog.com/articles/warriors-healthy-steph-nine-straight-butler-moody-road-trip.html</loc>
     <news:news>
       <news:publication>
         <news:name>Bay Area Sports Blog</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>49ers 33, Giants 23: Purdy for MVP, Buckner's Payback</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bayareasportsblog.com/articles/49ers-katz-pastrami-feast-metlife-giants-win.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Bay Area Sports Blog</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>49ers Celebrate Giants Win With a Katz's Pastrami Feast</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bayareasportsblog.com/articles/steph-curry-47-points-return-pelicans-age-38-jordan-lebron.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Bay Area Sports Blog</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Steph Curry Drops 47 in His Return and Joins Jordan and LeBron</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Nine Straight Wins With a Healthy Steph. Now Win on the Road</news:title>
     </news:news>
   </url>
 </urlset>
