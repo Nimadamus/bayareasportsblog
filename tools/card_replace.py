@@ -73,11 +73,15 @@ def hashes():
 
 
 def used_titles():
-    s = set()
+    # last credit line per slug wins (a redo supersedes the old photo); slugs with no article are stale
+    last = {}
     for ln in open('assets/img/players/CREDITS.txt', encoding='utf-8', errors='replace'):
-        m = re.match(r'^[^:]+:\s*(.+?), photo by', ln)
-        if m: s.add(m.group(1).strip().lower())
-    return s
+        m = re.match(r'^([^:]+):\s*(.+?), photo by', ln)
+        if not m: continue
+        key = m.group(1).strip(); base = key.split(' (')[0]
+        if '/' not in base and ' ' not in base and not os.path.exists('articles/%s.html' % base): continue
+        last[key] = m.group(2).strip().lower()
+    return set(last.values())
 
 
 def clean_alt(title):
