@@ -20,7 +20,7 @@ def published(path, html):
     if path.replace(os.sep, '/').endswith('injury-report.html'):   # living pages: lastmod = last real change
         m = re.search(r'"dateModified"\s*:\s*"([^"]+)"', html)
         if m:
-            return m.group(1)
+            return m.group(1)[:10]   # sitemap lastmod must be YYYY-MM-DD
     m = re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})"', html)
     if m:
         return m.group(1)

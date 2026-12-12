@@ -6,3 +6,5 @@ data/bay_bridge_series.json
 data/warriors_schedule.json
 data/gsc/
 data/niners_schedule.json
+tools/.thumb_gate_cache.json
+tools/.thumb_gate_cache.json.tmp

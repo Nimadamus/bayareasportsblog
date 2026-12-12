@@ -29,7 +29,8 @@ BASE = "https://bayareasportsblog.com/"
 # kept in step with _gen_sitemap.py - pages that are live and indexable but deliberately
 # not submitted. betting has no content and no plan for any.
 EXCLUDE = {'404.html', 'google6f74b54ecd988601.html', 'search.html',
-           'betting.html'}
+           'betting.html', 'google415ee1e6530e2d0f.html',
+           'hall-of-fame.html'}  # hall-of-fame.html = redirect stub
 TODAY = datetime.date.today()
 
 LOC = re.compile(r'<loc>([^<]+)</loc>')

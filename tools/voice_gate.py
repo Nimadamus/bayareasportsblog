@@ -176,6 +176,8 @@ def main():
     if '--all' in args:
         rows = []
         for p in sorted(glob.glob('articles/*.html')):
+            if p.endswith('injury-report.html'):   # data pages rebuilt by the injury job, not prose
+                continue
             r = score(p)
             if r: rows.append((r[0], p, r[1]))
         rows.sort()

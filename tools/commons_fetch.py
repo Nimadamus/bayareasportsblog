@@ -48,6 +48,14 @@ def main():
     qs = json.load(open('tools/photo_queries.json', encoding='utf-8'))
     pick = json.load(open('tools/photo_pick.json'))
     used = set(v for v in pick.values() if v)
+    # pick.json holds local paths, never Commons URLs, so it cannot stop the same Commons
+    # file being fetched again under a new name (that is how ~200 cards became duplicates).
+    # Every file ever credited is off limits for a new card.
+    used_titles = set()
+    if os.path.exists('assets/img/players/CREDITS.txt'):
+        for ln in open('assets/img/players/CREDITS.txt', encoding='utf-8', errors='replace'):
+            m = re.match(r'^[^:]+:\s*(.+?), photo by', ln)
+            if m: used_titles.add(m.group(1).strip().lower())
     only = set(sys.argv[1:])
     credits = []
     for slug, q in qs.items():
@@ -61,12 +69,13 @@ def main():
             res = search(q)
         except Exception as e:
             print('ERR ', slug, e); continue
-        res = [r for r in res if r['url'] not in used]
+        res = [r for r in res if r['url'] not in used and r['title'][5:].strip().lower() not in used_titles]
         if len(res) <= rank:
             print('NONE', slug, q); continue
         r = res[rank]
         open(dst, 'wb').write(get(r['url']))
         used.add(r['url'])
+        used_titles.add(r['title'][5:].strip().lower())
         pick[slug] = dst
         credits.append('%s: %s, photo by %s, %s, %s' % (slug, r['title'][5:], r['artist'][:80], r['lic'], r['page']))
         print('OK  ', slug, '<-', r['title'][5:], '|', r['lic'])

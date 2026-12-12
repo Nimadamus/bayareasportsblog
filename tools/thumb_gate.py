@@ -9,7 +9,35 @@ from PIL import Image
 import imagehash
 sys.path.insert(0, os.path.expanduser('~/tools/image_gate'))
 import image_gate as UG   # 2026-11-03: real photo, subject centred at every listing crop
+import json
 _ug={}
+# 2026-12-11: --site ran face + OCR checks on every card (300+) each time and was killed for
+# low memory. Results are cached per image content + gate version, so only new or changed
+# cards are checked; any edit to image_gate.py or this file invalidates the whole cache.
+_CACHE_P=os.path.join(os.path.dirname(os.path.abspath(__file__)),'.thumb_gate_cache.json')
+def _sha(path):
+    h=hashlib.sha1()
+    with open(path,'rb') as f:
+        for ch in iter(lambda: f.read(1<<20), b''): h.update(ch)
+    return h.hexdigest()
+_GATE_VER=_sha(UG.__file__)[:12]+_sha(os.path.abspath(__file__))[:12]
+try:
+    _cache=json.load(open(_CACHE_P,encoding='utf-8'))
+    if _cache.get('ver')!=_GATE_VER: _cache={'ver':_GATE_VER,'r':{}}
+except Exception: _cache={'ver':_GATE_VER,'r':{}}
+def _ug_check(p):
+    k=_sha(p)
+    r=_cache['r'].get(k)
+    if r is None:
+        r=UG.check(p,'card'); r={'ok':r['ok'],'why':r['why']}
+        _cache['r'][k]=r
+        if len(_cache['r'])%20==0: _save()   # a killed run keeps its progress
+    return r
+def _save():
+    try:
+        with open(_CACHE_P+'.tmp','w',encoding='utf-8') as f: json.dump(_cache,f)
+        os.replace(_CACHE_P+'.tmp',_CACHE_P)
+    except Exception: pass
 
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MINW,MINH=600,338          # min rendered source; cards are 1200x675
@@ -53,12 +81,13 @@ for pg,href,src,alt in cards:
         row['ok']=False; row['why'].append('MISSING'); info.append(row); continue
     by_src[src].add(href)
     try:
-        im=Image.open(p); w,h=im.size
-        if w<MINW or h<MINH: row['ok']=False; row['why'].append('lowres %dx%d'%(w,h))
-        r=w/float(h)
-        if abs(r-RATIO)>RTOL: row['ok']=False; row['why'].append('ratio %.2f'%r)
-        hashes[src]=imagehash.phash(im)
-        if p not in _ug: _ug[p]=UG.check(p,'card')
+        with Image.open(p) as im:
+            w,h=im.size
+            if w<MINW or h<MINH: row['ok']=False; row['why'].append('lowres %dx%d'%(w,h))
+            r=w/float(h)
+            if abs(r-RATIO)>RTOL: row['ok']=False; row['why'].append('ratio %.2f'%r)
+            if src not in hashes: hashes[src]=imagehash.phash(im)
+        if p not in _ug: _ug[p]=_ug_check(p)
         if not _ug[p]['ok']: row['ok']=False; row['why']+=_ug[p]['why']
     except Exception as e:
         row['ok']=False; row['why'].append('imgerr')
@@ -79,6 +108,7 @@ for i in range(len(srcs)):
                 if row['src'] in (os.path.basename(srcs[i][0]),os.path.basename(srcs[j][0])):
                     row['ok']=False; row['why'].append('PHASH-dup')
 
+_save()
 fails=[r for r in info if not r['ok']]
 print("THUMB GATE  pages=%s  cards=%d  PASS=%d  FAIL=%d"%(','.join(pages),len(info),len(info)-len(fails),len(fails)))
 for r in fails:
