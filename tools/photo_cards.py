@@ -97,6 +97,24 @@ def render(src, dst, mult=3.2):
     return mode, (box[2] - box[0]), off
 
 
+_HASHES = None
+def phash_near(path, card, dist=6):
+    """Name of another card whose perceptual hash is within dist of this image, else None."""
+    global _HASHES
+    import imagehash
+    if _HASHES is None:
+        _HASHES = {}
+        for f in glob.glob('assets/img/cards/*.jpg'):
+            n = os.path.basename(f)[:-4]
+            if re.search(r'-[468]00w$|\.__new$', n): continue
+            with Image.open(f) as im: _HASHES[n] = imagehash.phash(im)
+    with Image.open(path) as im: h = imagehash.phash(im)
+    for n, x in _HASHES.items():
+        if n != card and h - x < dist: return n
+    _HASHES[card] = h
+    return None
+
+
 def card_name(path):
     t = open(path, encoding='utf-8').read()
     m = re.search(r'og:image" content="https://bayareasportsblog\.com/assets/img/cards/(.*?)\.jpg"', t)
@@ -113,12 +131,20 @@ def main():
             report.append((slug, 'NO SOURCE', 0, None)); continue
         card = card_name('articles/%s.html' % slug)
         dst = 'assets/img/cards/%s.jpg' % card
+        # render to a temp file: the live card is only replaced by one that passes the
+        # gate AND is not a near copy of another card (phash), never by a failing one
+        tmp = dst[:-4] + '.__new.jpg'
         for mult in (3.2, 4.2, 5.5, 8.0, 14.0):
-            mode, cw, off = render(src, dst, mult)
-            g = GATE.check(dst, 'card')
+            mode, cw, off = render(src, tmp, mult)
+            g = GATE.check(tmp, 'card')
             if g['ok']: break
+        if g['ok']:
+            near = phash_near(tmp, card)
+            if near: g = {'ok': False, 'why': ['duplicate of ' + near]}
         if not g['ok']:
-            mode = 'GATE FAIL: ' + '; '.join(g['why'])
+            os.remove(tmp)
+            report.append((slug, 'GATE FAIL (old card kept): ' + '; '.join(g['why']), cw, off)); continue
+        os.replace(tmp, dst)
         for d in glob.glob('assets/img/cards/%s-[468]00w.*' % card) + ['assets/img/cards/%s.webp' % card]:
             if os.path.exists(d): os.remove(d)
         done.append(card)
@@ -132,6 +158,8 @@ def main():
     print('cards rebuilt', len(done))
     for i in range(0, len(done), 60):
         subprocess.check_call([sys.executable, 'tools/card_derivatives.py'] + done[i:i + 60], stdout=subprocess.DEVNULL)
+    if any(m == 'NO SOURCE' or m.startswith('GATE') for _, m, _, _ in report):
+        raise SystemExit(2)   # caller must find another photo (tools/card_replace.py)
 
 
 if __name__ == '__main__':

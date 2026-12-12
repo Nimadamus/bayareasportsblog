@@ -108,8 +108,13 @@ python tools/voice_gate.py articles/<slug>.html  # HUMAN score, ship at 70+
 python tools/voice_gate.py --all --min 70        # nothing on the site may fall under 70
 python tools/social_meta_gate.py
 python tools/desc_len_check.py
-python tools/thumb_gate.py
+python tools/thumb_gate.py --site                # every card on the site: unique (phash), no text, face uncut
 ```
+
+No unique photo for a card? Run `python tools/card_replace.py <slug>` with entries in
+`tools/card_queries.json` (player, then team or venue). It never writes a card that fails
+the gate or copies another card; if nothing passes it reports an EXCEPTION and the old
+card stays until a real photo is found. Never ship with thumb_gate failing.
 
 `voice_gate.py` prints a HUMAN score out of 100 and lists every hit. **Ship at 70 or
 better.** Below that, it is not a Bay Area Sports Blog column yet.

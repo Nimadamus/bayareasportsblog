@@ -24,10 +24,10 @@ def get(url):
 def search(q, n=15):
     p = {'action': 'query', 'format': 'json', 'generator': 'search', 'gsrnamespace': 6,
          'gsrsearch': q + ' filetype:bitmap', 'gsrlimit': n, 'prop': 'imageinfo',
-         'iiprop': 'url|size|extmetadata|mime', 'iiurlwidth': 1800}
+         'iiprop': 'url|size|extmetadata|mime', 'iiurlwidth': 1920}
     if q.startswith('File:'):   # exact file title
         p = {'action': 'query', 'format': 'json', 'titles': q, 'prop': 'imageinfo',
-             'iiprop': 'url|size|extmetadata|mime', 'iiurlwidth': 1800}
+             'iiprop': 'url|size|extmetadata|mime', 'iiurlwidth': 1920}
     d = json.loads(get(API + urllib.parse.urlencode(p)))
     pages = sorted(d.get('query', {}).get('pages', {}).values(), key=lambda x: x.get('index', 99))
     out = []
