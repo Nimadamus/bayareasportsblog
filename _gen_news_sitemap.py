@@ -33,6 +33,8 @@ def main():
         if f.endswith('injury-report.html'):   # living reference pages, not news
             continue
         s = rd(f)
+        if not re.search(r'"@type"\s*:\s*"NewsArticle"', s):
+            continue  # evergreen guides belong in the regular sitemap
         m = re.search(r'"datePublished":"(\d{4}-\d{2}-\d{2})"', s)
         if not m:
             continue

@@ -46,7 +46,10 @@ now = format_datetime(datetime.now(timezone.utc))
 
 def pub(d):
     try:
-        return format_datetime(datetime.strptime(d, '%Y-%m-%d').replace(tzinfo=timezone.utc))
+        stamp = datetime.fromisoformat(d.replace('Z', '+00:00'))
+        if stamp.tzinfo is None:
+            stamp = stamp.replace(tzinfo=timezone.utc)
+        return format_datetime(stamp.astimezone(timezone.utc))
     except Exception:
         return now
 

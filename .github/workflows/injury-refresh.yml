@@ -36,6 +36,10 @@ jobs:
           python _gen_warriors_injuries.py || echo "::warning::Warriors injury feed failed"
           python _gen_team_injuries.py raiders giants athletics sharks || echo "::warning::Raiders/Giants/A's/Sharks injury feed failed"
           python _gen_injury_hub.py
+      - name: Restore publisher metadata on refreshed reports
+        run: python _trust_schema.py
+      - name: Match structured headlines to visible articles
+        run: python tools/article_headlines.py
       - name: Restore AdSense on content pages
         run: python tools/adsense.py
       - name: Normalize homepage links

@@ -1,0 +1,8 @@
+.trip-plan{background:#0e211e;border:1px solid #426659;border-top:4px solid #e5bc76;padding:clamp(16px,4vw,28px);margin:28px 0;border-radius:8px;color:#faf5ea}
+.article .trip-plan h2{margin:0 0 12px;color:#ffdfa6;font-size:1.45em}
+.article .trip-plan p{color:#e1ede7;font-size:1rem;line-height:1.55;margin:12px 0}
+.trip-plan .times{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.trip-plan label{font:600 15px/1.4 system-ui;color:#edf7f3}
+.trip-plan input{display:block;min-width:0;width:100%;max-width:100%;box-sizing:border-box;margin:6px 0 0;padding:10px;background:#fff;color:#132420;border:1px solid #90ada4;border-radius:4px;font:16px system-ui}
+.trip-plan output{display:block;color:#ffdc98;font:700 18px/1.5 system-ui;margin-top:14px}
+.trip-plan input:focus-visible{outline:3px solid #e9b562;outline-offset:2px}

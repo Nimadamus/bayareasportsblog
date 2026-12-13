@@ -16,6 +16,7 @@ import sys
 import json
 import glob
 from datetime import datetime
+from html import unescape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -65,7 +66,7 @@ for slug in targets:
 
     h1 = re.search(r'<h1[^>]*>(.*?)</h1>', html, re.S)
     if h1:
-        h1_text = re.sub(r'<[^>]+>', '', h1.group(1)).strip()
+        h1_text = unescape(re.sub(r'<[^>]+>', '', h1.group(1))).strip()
         if node.get('headline', '').strip() != h1_text:
             warnings.append((slug, 'headline has drifted from the H1'))
     if len(node.get('headline', '')) > 110:
@@ -109,6 +110,7 @@ for slug in targets:
         allowed = {re.sub(r'<[^>]+>', '', h1.group(1)).strip() if h1 else '',
                    title.group(1).strip() if title else '',
                    node.get('headline', '').strip()}
+        allowed = {unescape(label) for label in allowed}
         if items and items[-1].get('name') and items[-1]['name'].strip() not in allowed:
             warnings.append((slug, 'last breadcrumb matches neither the H1, the title nor the headline'))
 

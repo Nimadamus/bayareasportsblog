@@ -38,13 +38,15 @@ def render(path, team=None):
     if team:
         name, tickets, pattern = teams[team]
         guide, = Path('articles').glob(pattern+'.html')
-        body = f'<strong>Going to a {name} game?</strong><a href="https://www.{tickets}">Official tickets</a>'
+        body = f'<strong>Going to {"an" if team == "athletics" else "a"} {name} game?</strong><a href="https://www.{tickets}">Official tickets</a>'
         if p != guide:
             body += f'<a href="{prefix}{guide}">{venues[team]}</a>'.replace(chr(92),'/')
         else:
             body += '<a href="bay-area-sports-venues-guide.html">Compare Bay Area stadiums and arenas</a>'
             for schedule in sorted(Path('articles').glob(team+'-*-schedule-season-hub.html')):
                 body += f'<a href="{schedule.name}">{name} game schedule</a>'
+        if team == 'giants' and not prefix:
+            body += '<a href="articles/oracle-park-transit-bart-caltrain-giants.html">Oracle Park by BART or Caltrain</a>'
         if team in affiliates:
             body += '<small>We may earn a commission if you buy through this link.</small>'+paid(affiliates[team],'Compare ticket prices')
         if team in sponsors:
@@ -75,6 +77,7 @@ Get a heads-up when our free Friday email launches. Expect one game worth watchi
         p.write_bytes(s.encode('utf8'))
 
 render('index.html')
+render('articles/oracle-park-transit-bart-caltrain-giants.html','giants')
 render('articles/bay-area-sports-venues-guide.html')
 for slug, (_, _, pattern) in teams.items():
     render(slug+'.html',slug)
