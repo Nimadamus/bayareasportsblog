@@ -15,13 +15,21 @@ teams = {
     'sharks': ('Sharks','nhl.com/sharks/tickets/','sap-center-guide*'),
     'athletics': ('Athletics','mlb.com/athletics/tickets','sutter-health-park-mlb*'),
 }
+venues = {
+    '49ers': "Levi's Stadium parking and transit",
+    'warriors': 'Chase Center visitor guide',
+    'sharks': 'SAP Center parking and entry guide',
+    'giants': 'Oracle Park and McCovey Cove guide',
+    'athletics': 'Sutter Health Park guide',
+}
+
 def paid(url, label):
     assert urlsplit(url).scheme == 'https' and urlsplit(url).hostname
     return f'<a rel="sponsored nofollow" href="{escape(url)}">{escape(label)}</a>'
 
 def render(path, team=None):
     p = Path(path)
-    s = p.read_text(encoding='utf8')
+    s = p.read_bytes().decode('utf8')
     prefix = '../' if p.parent.name == 'articles' else ''
     css = f'<link rel="stylesheet" href="{prefix}assets/fans.css">'
     if css not in s:
@@ -32,7 +40,11 @@ def render(path, team=None):
         guide, = Path('articles').glob(pattern+'.html')
         body = f'<strong>Going to a {name} game?</strong><a href="https://www.{tickets}">Official tickets</a>'
         if p != guide:
-            body += f'<a href="{prefix}{guide}">Venue guide</a>'.replace(chr(92),'/')
+            body += f'<a href="{prefix}{guide}">{venues[team]}</a>'.replace(chr(92),'/')
+        else:
+            body += '<a href="bay-area-sports-venues-guide.html">Compare Bay Area stadiums and arenas</a>'
+            for schedule in sorted(Path('articles').glob(team+'-*-schedule-season-hub.html')):
+                body += f'<a href="{schedule.name}">{name} game schedule</a>'
         if team in affiliates:
             body += '<small>We may earn a commission if you buy through this link.</small>'+paid(affiliates[team],'Compare ticket prices')
         if team in sponsors:
@@ -48,7 +60,7 @@ Get a heads-up when our free Friday email launches. Expect one game worth watchi
 <button type="submit">Notify me at launch</button></form>
 <small>Request one launch notice for our free Friday email via FormSubmit. <a href="privacy.html">Privacy</a></small>'''
     else:
-        body += '<a href="../index.html#fans">Friday email</a>'
+        body += '<a href="/#fans">Friday email</a>'
     body += f'<a href="{prefix}feed.xml">RSS feed</a><a href="{prefix}contact.html#partner">Sponsor a guide</a>'
     block = '<!-- fans --><aside id="fans" class="bay-fans" aria-label="Fan resources">'+body+'</aside><!-- /fans -->'
     if '<!-- fans -->' in s:
@@ -59,7 +71,7 @@ Get a heads-up when our free Friday email launches. Expect one game worth watchi
         pos = list(re.finditer('</section>',s))[1 if path=='index.html' else 0].end()
         s = s[:pos]+'\n'+block+s[pos:]
     assert s.count(block)==1 and css in s,p
-    if s != p.read_text(encoding='utf8'):
+    if s != p.read_bytes().decode('utf8'):
         p.write_bytes(s.encode('utf8'))
 
 render('index.html')

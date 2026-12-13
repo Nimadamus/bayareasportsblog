@@ -16,15 +16,13 @@ order = ['index.html','nfl.html','mlb.html','nba.html','nhl.html',
 DAILY = {'index.html','blog.html','giants.html','49ers.html','warriors.html',
          'athletics.html','sharks.html'}
 
-def published(path, html):
-    if path.replace(os.sep, '/').endswith('injury-report.html'):   # living pages: lastmod = last real change
-        m = re.search(r'"dateModified"\s*:\s*"([^"]+)"', html)
-        if m:
-            return m.group(1)[:10]   # sitemap lastmod must be YYYY-MM-DD
-    m = re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})"', html)
-    if m:
-        return m.group(1)
-    return datetime.date.fromtimestamp(os.path.getmtime(path)).isoformat()
+def editorial_date(html, field):
+    # Checkout time changes on every runner even when the content is unchanged.
+    match = re.search(r'"' + field + r'"\s*:\s*"(\d{4}-\d{2}-\d{2})(?:T[^"]*)?"', html)
+    return datetime.date.fromisoformat(match[1]).isoformat() if match else ''
+
+def last_modified(html):
+    return editorial_date(html, 'dateModified') or editorial_date(html, 'datePublished')
 
 def card_for(html):
     m = re.search(r'<meta property="og:image" content="(.*?)"', html)
@@ -43,19 +41,19 @@ for f in roots:
     html = open(f, encoding='utf-8', errors='ignore').read()
     loc = BASE if f == 'index.html' else BASE + f
     pri = '1.0' if f == 'index.html' else ('0.8' if f in order else '0.6')
-    entries.append((loc, published(f, html), 'daily' if f in DAILY else 'weekly', pri, card_for(html)))
+    entries.append((loc, last_modified(html), 'daily' if f in DAILY else 'weekly', pri, card_for(html)))
 for f in daily:
     html = open(f, encoding='utf-8', errors='ignore').read()
-    entries.append((BASE + f.replace(os.sep, '/'), published(f, html), 'monthly', '0.5', card_for(html)))
+    entries.append((BASE + f.replace(os.sep, '/'), last_modified(html), 'monthly', '0.5', card_for(html)))
 
 art_rows = []
 for f in arts:
     html = open(f, encoding='utf-8', errors='ignore').read()
     live = f.endswith('injury-report.html')
-    art_rows.append((BASE + f.replace(os.sep, '/'), published(f, html), 'hourly' if live else 'monthly', '0.9' if live else '0.7', card_for(html)))
+    art_rows.append((editorial_date(html, "datePublished"), BASE + f.replace(os.sep, '/'), last_modified(html), 'hourly' if live else 'monthly', '0.9' if live else '0.7', card_for(html)))
 # newest articles first so crawlers meet the fresh URLs early
-art_rows.sort(key=lambda r: r[1], reverse=True)
-entries += art_rows
+art_rows.sort(key=lambda r: r[0], reverse=True)
+entries += [row[1:] for row in art_rows]
 
 xml = ['<?xml version="1.0" encoding="UTF-8"?>',
        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -63,7 +61,8 @@ xml = ['<?xml version="1.0" encoding="UTF-8"?>',
 for loc, lastmod, freq, pri, img in entries:
     xml.append('  <url>')
     xml.append('    <loc>%s</loc>' % loc)
-    xml.append('    <lastmod>%s</lastmod>' % lastmod)
+    if lastmod:
+        xml.append('    <lastmod>%s</lastmod>' % lastmod)
     xml.append('    <changefreq>%s</changefreq>' % freq)
     xml.append('    <priority>%s</priority>' % pri)
     if img:

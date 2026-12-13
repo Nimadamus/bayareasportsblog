@@ -57,6 +57,10 @@ jobs:
         run: python tools/gameday.py
       - name: Restore AdSense on content pages
         run: python tools/adsense.py
+      - name: Normalize homepage links
+        run: python tools/canonical_links.py
+      - name: Update sitemap
+        run: python _gen_sitemap.py
       - name: Commit if anything changed
         run: |
           rm -f refresh.log

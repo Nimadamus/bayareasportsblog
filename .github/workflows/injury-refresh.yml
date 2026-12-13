@@ -38,6 +38,8 @@ jobs:
           python _gen_injury_hub.py
       - name: Restore AdSense on content pages
         run: python tools/adsense.py
+      - name: Normalize homepage links
+        run: python tools/canonical_links.py
       - name: Commit only real changes
         run: |
           changed=$(python tools/injury_changed.py)

@@ -15,6 +15,7 @@ import re
 import sys
 import json
 import glob
+from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -78,11 +79,21 @@ for slug in targets:
     if canon and canon.group(1) != BASE + path.replace('\\', '/'):
         problems.append((slug, 'canonical is not this page'))
 
+    dates = {}
     for key in ('datePublished', 'dateModified'):
-        if node.get(key) and not re.fullmatch(r'\d{4}-\d{2}-\d{2}', node[key]):
+        value = node.get(key, '')
+        try:
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2})?)?', value):
+                raise ValueError
+            dates[key] = datetime.fromisoformat(value.replace('Z', '+00:00'))
+        except (TypeError, ValueError):
             problems.append((slug, '%s is not an ISO date' % key))
-    if node.get('dateModified', '') < node.get('datePublished', ''):
-        problems.append((slug, 'dateModified is before datePublished'))
+    if len(dates) == 2:
+        pub, mod = dates['datePublished'], dates['dateModified']
+        if not (pub.tzinfo and mod.tzinfo):
+            pub, mod = pub.date(), mod.date()
+        if mod < pub:
+            problems.append((slug, 'dateModified is before datePublished'))
 
     for extra in ('author', 'publisher'):
         val = node.get(extra)
