@@ -1,0 +1,7 @@
+.bay-fans{box-sizing:border-box;background:#0e1b19;color:#f2efe6;max-width:1060px;margin:28px auto;padding:clamp(18px,4vw,34px);border-block:3px double #ba9457;font:16px/1.5 Archivo,Arial,sans-serif;clear:both}
+.bay-fans strong{display:block;font:700 clamp(22px,3vw,31px)/1.15 Fraunces,Georgia,serif;color:#fff5da;margin-bottom:10px}
+.bay-fans a{color:#f6cc87;text-decoration:underline;text-underline-offset:3px;display:inline-block;margin:4px 14px 4px 0}
+.bay-fans form{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:14px 0}
+.bay-fans input,.bay-fans button{font:inherit;padding:10px;border:1px solid #d6b87d;background:#fff;color:#07100f;max-width:100%;box-sizing:border-box;min-width:0}
+.bay-fans button{font-weight:bold;background:#f6cc87;cursor:pointer}
+.bay-fans small{display:block;color:#c0d0c6;font:14px/1.5 Arial,sans-serif}

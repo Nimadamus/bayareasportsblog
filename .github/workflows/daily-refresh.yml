@@ -53,6 +53,8 @@ jobs:
           python _nav_injuries.py             2>&1 | tee -a refresh.log
           python tools/injury_autolink.py     2>&1 | tee -a refresh.log
           grep -h 'FEED FAILED' refresh.log | sed 's/^/::warning::/' || true
+      - name: Restore game-day links
+        run: python tools/gameday.py
       - name: Commit if anything changed
         run: |
           rm -f refresh.log
