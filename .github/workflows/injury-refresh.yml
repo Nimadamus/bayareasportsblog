@@ -36,6 +36,8 @@ jobs:
           python _gen_warriors_injuries.py || echo "::warning::Warriors injury feed failed"
           python _gen_team_injuries.py raiders giants athletics sharks || echo "::warning::Raiders/Giants/A's/Sharks injury feed failed"
           python _gen_injury_hub.py
+      - name: Restore AdSense on content pages
+        run: python tools/adsense.py
       - name: Commit only real changes
         run: |
           changed=$(python tools/injury_changed.py)

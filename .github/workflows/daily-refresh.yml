@@ -55,6 +55,8 @@ jobs:
           grep -h 'FEED FAILED' refresh.log | sed 's/^/::warning::/' || true
       - name: Restore game-day links
         run: python tools/gameday.py
+      - name: Restore AdSense on content pages
+        run: python tools/adsense.py
       - name: Commit if anything changed
         run: |
           rm -f refresh.log

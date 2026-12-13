@@ -49,8 +49,8 @@ rather than confirmed, the story says it is reported.</p>
 <h3 style="margin-top:30px">What this blog does not do</h3>
 <ul>
 <li>No wire copy is republished here. Every column is written for this site.</li>
-<li>No sponsored posts and no paid placements. If that ever changes it will be
-disclosed on the <a href="privacy.html">ownership page</a> before it runs.</li>
+<li>Advertisers cannot buy coverage or influence our opinions. See our
+<a href="privacy.html">advertising disclosures</a>.</li>
 <li>No headline that the story does not support.</li>
 <li>No quietly deleting a story that aged badly. See the
 <a href="corrections.html">corrections policy</a>.</li>
@@ -127,13 +127,21 @@ sportsbook. Editorial decisions are made by Bay Area Sports Blog staff and by
 nobody else.</p>
 
 <h3 style="margin-top:30px">How it is funded</h3>
-<p>The site currently runs no advertising, no sponsored posts, no affiliate
-placements and no paid subscriptions. If any of that changes, it will be
-disclosed on this page and labelled in the stories it affects, before it
-runs.</p>
+<p>We use Google AdSense on sports pages and may earn money when ads appear.
+Advertisers have no say in our reporting or rankings. We currently have no sponsored
+stories, affiliate placements or paid subscriptions.</p>
+<h3 style="margin-top:30px">Advertising and your choices</h3>
+<p>When you visit pages with ad code, Google and its advertising partners may receive
+your IP address, page URL and browser information. They may use cookies, web beacons
+or other identifiers to deliver and measure ads, prevent fraud and, where permitted,
+personalize ads based on visits to this and other sites.</p>
+<p>Read <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner sites</a>.
+You can manage personalized ads in <a href="https://myadcenter.google.com/">My Ad Center</a>,
+visit <a href="https://optout.aboutads.info/">AdChoices</a> for participating vendors,
+or manage cookies through your browser.</p>
 
 <h3 style="margin-top:30px">What data this site collects</h3>
-<p>Reading is free. No analytics or advertising trackers are installed.
+<p>Reading is free.
 Our contact, sponsorship and newsletter request forms send the information you enter through
 <a href="https://formsubmit.co/">FormSubmit</a> to our inbox.
 We use it to respond to inquiries or notify you when the weekly email launches.
