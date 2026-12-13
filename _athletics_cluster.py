@@ -80,73 +80,7 @@ ROYALS_4_3_BOX = """<div class="reftable">
 </div>"""
 
 ARTICLES = [
-# ------------------------------------------------------- 1. Sutter Health Park evergreen
-dict(slug='sutter-health-park-mlb-guide-dimensions-capacity',
-     section='Athletics', tag='Athletics', hub='Athletics',
-     title='Sutter Health Park: What It Is Like When MLB Plays in a Triple-A Yard',
-     h1="Sutter Health Park: What Actually Happens When a Major League Team Plays in a Triple-A Ballpark",
-     dek="Fourteen thousand seats, a 325-foot right field, the third-windiest conditions "
-         "in baseball, and a home run rate that ranks second in the major leagues. The "
-         "numbers behind the strangest home field in the sport.",
-     desc="Sutter Health Park by the numbers: capacity 14,014, the dimensions, the wind, "
-          "and why it produces the second-highest home run rate in Major League Baseball.",
-     date='2026-08-08',
-     card=('athletics', 'Sutter Health Park', 'A 14,014-seat major league home field'),
-     body=[
-      "There is no precedent for this. A Major League Baseball franchise is playing its "
-      "home schedule in a ballpark built for Triple-A, in a city that is not its own, "
-      "in front of a fraction of the crowd it used to draw, while it waits for a "
-      "building in another state. This page is the factual version of that. The "
-      "{grievance} is where we keep the feelings.",
-      "<b>The size of it.</b> Sutter Health Park holds 14,014. The fixed seating is "
-      "10,624, the rest is lawn and standing room. For scale, that is a capacity smaller "
-      "than most college basketball arenas, hosting a sport that expects forty thousand. "
-      "The A's have averaged 9,781 over their time here, which means the building is not "
-      "even full most nights.",
-      "<b>The dimensions.</b> Left field 330, centre 403, right field 325. Those corner "
-      "numbers are short by major league standards and that centre-field number is not, "
-      "which produces a strange shape: a park with one of the largest outfield footprints "
-      "in the sport and two of the more reachable corners.",
-      "<b>The wind, which is the real story.</b> Average wind speed at Sutter Health Park "
-      "is 11.1 miles per hour, the third highest in Major League Baseball. Add Sacramento "
-      "summer heat, which thins the air and carries a ball further than coastal "
-      "conditions ever will, and you get a park that punishes pitchers in a way nothing "
-      "in the Bay Area does.",
-      "<b>What the numbers actually come out as.</b> Second in Major League Baseball for "
-      "home runs. Second for total runs. Third for doubles and triples. Fourth for total "
-      "hits. This is one of the most offense-friendly environments in the sport, and it "
-      "happened by accident, nobody designed a launching pad, they just moved a major "
-      "league team into a minor league park in a hot, windy valley.",
-      "<b>Why that matters beyond trivia.</b> Every pitching statistic this franchise "
-      "produces right now is distorted, and so is every hitting statistic. A pitcher who "
-      "posts a mediocre ERA here might be doing genuinely good work. A hitter whose "
-      "numbers look like a breakout might be a product of the air. Anyone evaluating "
-      "these players, including whoever runs this team in 2028, has to correct for a "
-      "ballpark that no other franchise has ever had to correct for.",
-      "<b>The comparison nobody makes.</b> Across the bay, {oracle} suppresses home runs "
-      "by roughly a fifth. Sutter Health Park is near the top of the league for them. Two "
-      "teams ninety minutes apart are playing in about as different a pair of environments "
-      "as the sport currently offers, and one of those environments is temporary.",
-      "<b>Is it a good place to watch a game?</b> Honestly, yes, a small park with a "
-      "lawn and good sightlines is a pleasant evening, and people who have gone say so. "
-      "That is the uncomfortable part of the whole thing. It is a lovely little ballpark. "
-      "It is just not a major league home, and it was never supposed to be one, which is "
-      "the whole of {legacy2}. {timeline} covers how long this arrangement has left to "
-      "run.",
-      "The roster playing in it is on the {depth}, and the rest is on the {hub}.",
-     ],
-     links={'grievance': ('athletics-sacramento-bay-area-villains.html', 'grievance column'),
-            'oracle': ('oracle-park-mccovey-cove-splash-hits-guide.html', 'Oracle Park'),
-            'timeline': ('athletics-oakland-sacramento-las-vegas-timeline.html',
-                         'The relocation timeline'),
-            'legacy2': ('oakland-athletics-legacy-what-the-bay-area-lost.html',
-                        'what the Bay Area lost'),
-            'depth': ('athletics-2026-roster-depth-chart.html', 'depth chart page'),
-            'hub': ('../athletics.html', "A's hub")},
-     related=[('athletics-oakland-sacramento-las-vegas-timeline.html', 'Athletics', 'Oakland to Sacramento to Las Vegas: The Timeline'),
-              ('athletics-sacramento-bay-area-villains.html', 'Bay Area Villains', "The A's Play in Sacramento Now"),
-              ('athletics-2026-roster-depth-chart.html', 'Athletics', "The Athletics Roster and Depth Chart")]),
-
+# sutter-health-park-mlb-guide-dimensions-capacity is maintained in its existing HTML file. Do not overwrite it here.
 # ------------------------------------------------------- 2. Relocation timeline evergreen
 dict(slug='athletics-oakland-sacramento-las-vegas-timeline',
      section='Athletics', tag='Athletics', hub='Athletics',
@@ -239,11 +173,7 @@ dict(slug='athletics-2026-roster-depth-chart',
       "Ginn have both had games that looked like a future and games that looked like "
       "development. Ginn's return from a blister was one of the few genuinely encouraging "
       "stretches of the summer.",
-      "<b>What the ballpark does to all of them.</b> Every one of those evaluations has "
-      "to be discounted, because {sutter} produces the second-highest home run rate in "
-      "the major leagues. A pitcher surviving here is doing harder work than his ERA "
-      "suggests. That is not an excuse, it is a measurement problem, and it is unique to "
-      "this franchise.",
+      "To judge a pitcher at {sutter}, compare his home and road results over the same period. Look at walks, strikeouts and home runs separately. A short foul line alone cannot explain a change in ERA.",
       "<b>Bullpen.</b> The part that has cost the most games. Blown leads in the eighth, "
       "extra-inning losses, and at one point a defeat sealed by consecutive wild pitches. "
       "For a team whose starters have generally competed, the back end has been the "

@@ -55,6 +55,13 @@ def render(path, team=None):
     else:
         body = '''<strong>This weekend in Bay Area sports</strong>
 Get a heads-up when our free Friday email launches. Expect one game worth watching, one fan argument and one tip for getting to the stadium.'''
+    if path == 'index.html':
+        body = ('<strong>Plan your game day</strong><nav aria-label="Fan guides">'
+                '<a href="articles/bay-area-sports-venues-guide.html">Stadium guides</a>'
+                '<a href="articles/oracle-park-transit-bart-caltrain-giants.html#trip-heading">Oracle Park train calculator</a>'
+                '<a href="articles/sutter-health-park-mlb-guide-dimensions-capacity.html#park-budget">A’s ticket budget</a>'
+                '<a href="articles/sharks-2026-27-roster-depth-chart.html">Sharks ice time</a></nav>'
+                '<hr style="border:0;border-top:1px solid #355451;margin:20px 0">' + body)
     if not prefix:
         body += '''<form action="https://formsubmit.co/nj2121@gmail.com" method="post">
 <input type="hidden" name="_subject" value="Friday email launch request">

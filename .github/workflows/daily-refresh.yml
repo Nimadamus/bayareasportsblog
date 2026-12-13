@@ -48,6 +48,7 @@ jobs:
           python _gen_team_injuries.py raiders giants athletics sharks 2>&1 | tee -a refresh.log || echo "::warning::Raiders/Giants/A's/Sharks injury report refresh failed" | tee -a refresh.log
           python _gen_injury_hub.py           2>&1 | tee -a refresh.log || echo "::warning::Bay Area injury hub refresh failed" | tee -a refresh.log
           python _gen_purdy_stats.py          2>&1 | tee -a refresh.log || echo "::warning::Purdy stats refresh failed" | tee -a refresh.log
+          python tools/sharks_usage.py 2>&1 | tee -a refresh.log || echo "::warning::Keeping previous Sharks roster" | tee -a refresh.log
           python _trust_schema.py             2>&1 | tee -a refresh.log
           python _footer_links.py             2>&1 | tee -a refresh.log
           python _nav_injuries.py             2>&1 | tee -a refresh.log
