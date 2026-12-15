@@ -154,6 +154,22 @@ def shape_block(rows):
             % '\r\n    '.join(lines))
 
 
+RECAPS_2026 = {
+    1: "49ers-rams-27-7-melbourne-purdy-three-touchdowns-goal-line-stand.html",
+    2: "49ers-dolphins-35-13-purdy-five-straight-touchdowns.html",
+    3: "49ers-cardinals-36-30-purdy-four-touchdowns-kittle-holding.html",
+    4: "49ers-broncos-24-14-greenlaw-revenge-kittle-juszczyk-injury.html",
+    5: "49ers-beat-seahawks-32-29-seattle-five-and-oh.html",
+    6: "49ers-beat-commanders-23-17-six-and-oh-1972-dolphins-watch.html",
+    9: "49ers-raiders-38-17-levis-five-takeaways-six-receivers-out.html",
+    10: "49ers-cowboys-46-40-purdy-mccaffrey-deebo-shootout-mvp.html",
+    11: "49ers-vikings-35-10-mexico-city-purdy-near-perfect-world-champs.html",
+    12: "49ers-seahawks-20-17-comeback-mac-jones-nine-sacks.html",
+    13: "49ers-giants-33-23-purdy-mvp-buckner-montana-payback.html",
+    14: "49ers-rams-27-12-bosa-nfc-west-clinch.html",
+}
+
+
 def table_block(rows):
     body = []
     for r in rows:
@@ -162,6 +178,9 @@ def table_block(rows):
             result = '%s %d-%d' % ('W' if r['won'] else 'L',
                                    max(r['us_score'], r['them_score']),
                                    min(r['us_score'], r['them_score']))
+            recap = RECAPS_2026.get(r['week']) if when.year == 2026 else None
+            if recap and os.path.isfile(os.path.join(ROOT, 'articles', recap)):
+                result = '<a href="%s">%s recap</a>' % (recap, result)
         elif r['state'] == 'STATUS_SCHEDULED':
             result = clock(when)
         else:
