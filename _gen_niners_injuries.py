@@ -335,7 +335,7 @@ def region(rows, now, nxt, cover):
     q = [r for r in rows if r['status'] == 'Questionable' and r not in lists]
     out = [r for r in rows if r['status'] not in ('Questionable', 'Active') and r not in lists]
     cleared = [r for r in rows if r['status'] == 'Active']
-    counts = '%d out or doubtful, %d questionable, %d on injured reserve, PUP or another reserve list' % (len(out), len(q), len(lists))
+    counts = '%d out or doubtful outside the reserve lists, %d questionable, %d on injured reserve, PUP or another reserve list' % (len(out), len(q), len(lists))
     parts = ['<p><b>Updated %s.</b> %s.%s</p>' % (
         day(now, True), counts[0].upper() + counts[1:],
         (' Next game: %s.' % html.escape(nxt)) if nxt else '')]
@@ -358,7 +358,7 @@ def article(now, nxt, rows, cover):
   <div class="byline">Bay Area Sports Blog Staff &middot; 49ers &middot; Updated %(upd)s</div>
   <picture><source type="image/webp" srcset="../assets/img/cards/%(slug)s-400w.webp 400w, ../assets/img/cards/%(slug)s-600w.webp 600w, ../assets/img/cards/%(slug)s-800w.webp 800w, ../assets/img/cards/%(slug)s.webp 1200w" sizes="(max-width: 820px) 92vw, 760px"><img src="../assets/img/cards/%(slug)s.jpg" alt="49ers injury report card from Bay Area Sports Blog" width="1200" height="675" decoding="async" fetchpriority="high" srcset="../assets/img/cards/%(slug)s-400w.jpg 400w, ../assets/img/cards/%(slug)s-600w.jpg 600w, ../assets/img/cards/%(slug)s-800w.jpg 800w, ../assets/img/cards/%(slug)s.jpg 1200w" sizes="(max-width: 820px) 92vw, 760px"></picture>
 
-  <p>This is the page to check before a 49ers game. Every player on the league injury report is here with his position, the injury, his status and when it last changed. It refreshes several times a day, so you never need a new link for a new week.</p>
+  <p>Check the Pacific update time before kickoff. The first two counts cover players outside the reserve lists. A player listed as out on PUP counts only in the reserve total. Check the <a href="https://www.49ers.com/team/injury-report/">team injury report</a> for game designations and the <a href="49ers-2026-schedule-season-hub.html">schedule</a> for kickoff times.</p>
 
   <h2>The current report</h2>
 %(region)s
@@ -437,14 +437,16 @@ def faq(rows, now):
     """Plain questions people search, answered from the current report (visible + FAQPage)."""
     team = team_short()
     live = [r for r in rows if r['status'] != 'Active']
-    out = [r for r in ordered(live) if (r.get('game') or r['status']) in ('Out', 'Injured Reserve', 'Doubtful')]
+    out = [r for r in ordered(live) if (r.get('game') or r['status']) in ('Out', 'Injured Reserve', 'Doubtful') or (LEAGUE == 'nfl' and (r.get('list') or '').upper() in LIST_LABELS)]
     maybe = [r for r in ordered(live) if (r.get('game') or r['status']) in ('Questionable', 'Probable', 'Day-To-Day', 'Day to day')]
     qa = []
+    question = ('Who is out, doubtful or on a reserve list for the %s?' if LEAGUE == 'nfl'
+                else 'Who is out for the %s right now?') % team
     if out:
-        qa.append(('Who is out for the %s right now?' % team,
+        qa.append((question,
                    'As of %s: %s.' % (day(now), names(out, 8))))
     else:
-        qa.append(('Who is out for the %s right now?' % team,
+        qa.append((question,
                    'As of %s, nobody on the %s is ruled out or on a reserve list.' % (day(now), team)))
     if maybe:
         qa.append(('Who is questionable or day to day for the %s?' % team,
