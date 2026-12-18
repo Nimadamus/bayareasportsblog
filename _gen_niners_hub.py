@@ -167,6 +167,7 @@ RECAPS_2026 = {
     12: "49ers-seahawks-20-17-comeback-mac-jones-nine-sacks.html",
     13: "49ers-giants-33-23-purdy-mvp-buckner-montana-payback.html",
     14: "49ers-rams-27-12-bosa-nfc-west-clinch.html",
+    15: "49ers-chargers-31-21-purdy-mvp-blocked-kick-13-1.html",
 }
 
 
