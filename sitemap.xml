@@ -10,7 +10,7 @@
     <loc>https://bayareasportsblog.com/nfl.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <image:image><image:loc>https://bayareasportsblog.com/assets/img/cards/49ers-chargers-31-21-purdy-mvp-blocked-kick-13-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bayareasportsblog.com/assets/img/cards/49ers-eddy-pineiro-hot-seat-missed-kicks-super-bowl-ring.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://bayareasportsblog.com/mlb.html</loc>
@@ -556,6 +556,13 @@
     <loc>https://bayareasportsblog.com/daily/index.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bayareasportsblog.com/articles/49ers-eddy-pineiro-hot-seat-missed-kicks-super-bowl-ring.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://bayareasportsblog.com/assets/img/cards/49ers-eddy-pineiro-hot-seat-missed-kicks-super-bowl-ring.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://bayareasportsblog.com/articles/49ers-chargers-31-21-purdy-mvp-blocked-kick-13-1.html</loc>
