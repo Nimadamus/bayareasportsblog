@@ -44,6 +44,8 @@ jobs:
         run: python tools/adsense.py
       - name: Normalize homepage links
         run: python tools/canonical_links.py
+      - name: Place the Trust My Record promotion
+        run: python tools/tmr_promo.py
       - name: Commit only real changes
         run: |
           changed=$(python tools/injury_changed.py)
