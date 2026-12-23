@@ -6,8 +6,17 @@
   <description>Every Bay Area team, argued about properly. The 49ers, Warriors, Giants, A's and Sharks, written by a fan, not a network.</description>
   <language>en-us</language>
   <copyright>Copyright 2026 Bay Area Sports Blog</copyright>
-  <lastBuildDate>Sat, 19 Dec 2026 19:56:40 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 04:58:52 +0000</lastBuildDate>
   <atom:link href="https://bayareasportsblog.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>49ers Try Out Three Kickers: Folk, Koo and Hopkins</title>
+    <link>https://bayareasportsblog.com/articles/49ers-kicker-tryouts-folk-koo-hopkins-pineiro.html</link>
+    <guid isPermaLink="true">https://bayareasportsblog.com/articles/49ers-kicker-tryouts-folk-koo-hopkins-pineiro.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>49ers</category>
+    <description>The 49ers tried out Nick Folk, Younghoe Koo and Dustin Hopkins with Eddy Piñeiro at 12 misses. Who I&#39;d sign, and why Eddy should still kick in Kansas City.</description>
+    <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-kicker-tryouts-folk-koo-hopkins-pineiro.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Eddy Piñeiro Is on the Hot Seat and the 49ers Are 13-1</title>
     <link>https://bayareasportsblog.com/articles/49ers-eddy-pineiro-hot-seat-missed-kicks-super-bowl-ring.html</link>
@@ -203,7 +212,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/athletics-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>A&amp;#x27;s</category>
-    <description>A&#39;s injury report for Sat, Dec 19: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
+    <description>A&#39;s injury report for Tue, Dec 22: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/athletics-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -221,7 +230,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/giants-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Giants</category>
-    <description>Giants injury report for Sat, Dec 19: Kenley Jansen (out), Rowan Wick (out) and 14 more. Status and expected return for each.</description>
+    <description>Giants injury report for Tue, Dec 22: Kenley Jansen (out), Rowan Wick (out) and 14 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/giants-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -230,7 +239,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/raiders-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Raiders</category>
-    <description>Raiders injury report for Sat, Dec 19: Darrell Luter Jr. (questionable), Trey Zuhn III (questionable) and 8 more. Status and expected return for each.</description>
+    <description>Raiders injury report for Tue, Dec 22: Darrell Luter Jr. (questionable), JJ Pegues (questionable) and 10 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/raiders-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -239,7 +248,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/sharks-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Sharks</category>
-    <description>Sharks injury report for Sat, Dec 19: Igor Chernyshov (injured reserve) and Quentin Musty (injured reserve). Status and expected return for each.</description>
+    <description>Sharks injury report for Tue, Dec 22: Ivar Stenberg (out), Michael Misa (day to day) and 3 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/sharks-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -358,15 +367,6 @@
     <category>Giants</category>
     <description>The Giants and Dodgers are six wins apart after more than 2,600 games. The head to head record, 1951, 1982, 1993, 2021 and why a Giants fan never lets go.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/giants-dodgers-rivalry-history.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Levi&#39;s Stadium Parking, Tailgating and Bag Policy for 49ers Games</title>
-    <link>https://bayareasportsblog.com/articles/levis-stadium-guide-parking-transit-bag-policy.html</link>
-    <guid isPermaLink="true">https://bayareasportsblog.com/articles/levis-stadium-guide-parking-transit-bag-policy.html</guid>
-    <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    <category>49ers</category>
-    <description>Choose a 49ers parking pass, plan a two-car tailgate, check clear bag sizes and connect from BART or Caltrain to Levi&#39;s Stadium in Santa Clara.</description>
-    <enclosure url="https://bayareasportsblog.com/assets/img/cards/levis-stadium-guide-parking-transit-bag-policy.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
