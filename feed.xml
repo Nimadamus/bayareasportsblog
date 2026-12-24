@@ -6,7 +6,7 @@
   <description>Every Bay Area team, argued about properly. The 49ers, Warriors, Giants, A's and Sharks, written by a fan, not a network.</description>
   <language>en-us</language>
   <copyright>Copyright 2026 Bay Area Sports Blog</copyright>
-  <lastBuildDate>Thu, 24 Dec 2026 09:45:05 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 15:52:53 +0000</lastBuildDate>
   <atom:link href="https://bayareasportsblog.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>49ers 2027 Contracts: Bosa, Buckner, Deebo, Who Stays</title>
@@ -16,6 +16,15 @@
     <category>49ers</category>
     <description>Nick Bosa&#39;s cap number hits $54.9 million in 2027, and Buckner, Deebo, Greenlaw and Juszczyk need new deals. My call on who the 49ers keep and who&#39;s gone.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-2027-contracts-bosa-buckner-deebo-who-stays.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Shanahan Won&#39;t Rest Evans or Deebo With the 1 Seed Open</title>
+    <link>https://bayareasportsblog.com/articles/49ers-mike-evans-deebo-samuel-chiefs-shanahan-no-rest.html</link>
+    <guid isPermaLink="true">https://bayareasportsblog.com/articles/49ers-mike-evans-deebo-samuel-chiefs-shanahan-no-rest.html</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <category>49ers</category>
+    <description>Mike Evans has two sore Achilles, Deebo Samuel has a bad shoulder, and Kyle Shanahan says healthy 49ers play at Kansas City. He&#39;s right, and I&#39;d still sit one.</description>
+    <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-mike-evans-deebo-samuel-chiefs-shanahan-no-rest.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Mac Jones Is Almost Certainly Leaving the 49ers in 2027</title>
@@ -358,15 +367,6 @@
     <category>Bay Area</category>
     <description>Every retired number in the Bay Area: the 49ers, Giants, Warriors, Sharks and A&#39;s, who wore them, who should be next, and why the Raiders have none.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/bay-area-retired-numbers-every-team.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Bay Area Stadiums and Arenas, Ranked: Every Venue Guide</title>
-    <link>https://bayareasportsblog.com/articles/bay-area-sports-venues-guide.html</link>
-    <guid isPermaLink="true">https://bayareasportsblog.com/articles/bay-area-sports-venues-guide.html</guid>
-    <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Bay Area</category>
-    <description>Every Bay Area stadium and arena ranked by a fan: Oracle Park, SAP Center, Chase Center, Levi&#39;s Stadium, Cal, Stanford and Sutter Health Park, plus the ghosts.</description>
-    <enclosure url="https://bayareasportsblog.com/assets/img/cards/bay-area-sports-venues-guide.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
