@@ -6,8 +6,17 @@
   <description>Every Bay Area team, argued about properly. The 49ers, Warriors, Giants, A's and Sharks, written by a fan, not a network.</description>
   <language>en-us</language>
   <copyright>Copyright 2026 Bay Area Sports Blog</copyright>
-  <lastBuildDate>Thu, 24 Dec 2026 15:52:53 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 00:57:08 +0000</lastBuildDate>
   <atom:link href="https://bayareasportsblog.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Mike Evans and Deebo Samuel Out vs. Chiefs: Who&#39;s Left</title>
+    <link>https://bayareasportsblog.com/articles/49ers-mike-evans-deebo-samuel-out-chiefs-keenan-allen-watkins.html</link>
+    <guid isPermaLink="true">https://bayareasportsblog.com/articles/49ers-mike-evans-deebo-samuel-out-chiefs-keenan-allen-watkins.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <category>49ers</category>
+    <description>Mike Evans and Deebo Samuel are both out Sunday at Kansas City. Here come Keenan Allen, Jordan Watkins and an old Chief, and I&#39;ve nearly talked myself into it.</description>
+    <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-mike-evans-deebo-samuel-out-chiefs-keenan-allen-watkins.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>49ers 2027 Contracts: Bosa, Buckner, Deebo, Who Stays</title>
     <link>https://bayareasportsblog.com/articles/49ers-2027-contracts-bosa-buckner-deebo-who-stays.html</link>
@@ -239,7 +248,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/athletics-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>A&amp;#x27;s</category>
-    <description>A&#39;s injury report for Thu, Dec 24: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
+    <description>A&#39;s injury report for Fri, Dec 25: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/athletics-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -257,7 +266,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/giants-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Giants</category>
-    <description>Giants injury report for Thu, Dec 24: Kenley Jansen (out), Rowan Wick (out) and 14 more. Status and expected return for each.</description>
+    <description>Giants injury report for Fri, Dec 25: Kenley Jansen (out), Rowan Wick (out) and 14 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/giants-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -266,7 +275,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/raiders-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Raiders</category>
-    <description>Raiders injury report for Thu, Dec 24: Jeremy Chinn (questionable), Folorunso Fatukasi (questionable) and 9 more. Status and expected return for each.</description>
+    <description>Raiders injury report for Fri, Dec 25: Michael Mayer (out), Jeremy Chinn (out) and 9 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/raiders-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -275,7 +284,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/sharks-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Sharks</category>
-    <description>Sharks injury report for Thu, Dec 24: Ivar Stenberg (day to day), Michael Misa (day to day) and 3 more. Status and expected return for each.</description>
+    <description>Sharks injury report for Fri, Dec 25: Ivar Stenberg (day to day), Michael Misa (day to day) and 3 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/sharks-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -358,15 +367,6 @@
     <category>49ers</category>
     <description>How many Super Bowls have the 49ers won? Five in eight tries. Every 49ers Super Bowl, the NFC title games and the full playoff history through 2025.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-playoff-super-bowl-history.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Bay Area Retired Numbers: Every Team, Every Jersey</title>
-    <link>https://bayareasportsblog.com/articles/bay-area-retired-numbers-every-team.html</link>
-    <guid isPermaLink="true">https://bayareasportsblog.com/articles/bay-area-retired-numbers-every-team.html</guid>
-    <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Bay Area</category>
-    <description>Every retired number in the Bay Area: the 49ers, Giants, Warriors, Sharks and A&#39;s, who wore them, who should be next, and why the Raiders have none.</description>
-    <enclosure url="https://bayareasportsblog.com/assets/img/cards/bay-area-retired-numbers-every-team.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
