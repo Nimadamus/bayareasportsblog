@@ -1,0 +1,511 @@
+{
+ "slug": "willie-brown",
+ "name": "Willie Brown",
+ "nickname": "Old Man Willie",
+ "team": "Oakland Raiders",
+ "team_key": "lv",
+ "position": "Cornerback",
+ "bay_years": "1967 to 1978",
+ "numbers": "24",
+ "inducted": "2026-11-30",
+ "sort": 64,
+ "dek": "An undrafted Grambling end who became the king of bump and run, and the man who took Tarkenton 75 yards to seal our first Super Bowl.",
+ "meta_description": "Willie Brown, Raiders cornerback 1967 to 1978: 54 career picks, 75 yard Super Bowl XI touchdown, Hall of Fame 1984. Stats, clutch moments, quotes.",
+ "tiles": [
+  {
+   "value": "54",
+   "label": "Career interceptions, 39 of them as a Raider"
+  },
+  {
+   "value": "75",
+   "label": "Yard interception return to clinch Super Bowl XI"
+  },
+  {
+   "value": "3",
+   "label": "Playoff interceptions returned for touchdowns"
+  },
+  {
+   "value": "9",
+   "label": "AFL All Star Games and Pro Bowls"
+  }
+ ],
+ "photo": {
+  "file": "assets/img/players/hof/willie-brown.jpg",
+  "alt": "Willie Brown smiling in a Raiders cap and a Hawaiian shirt in 2007",
+  "caption": "Willie Brown at Pearl Harbor in 2007, Raiders cap on.",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:WillieBrown.jpg",
+  "author": "United States Navy photo by Mass Communication Specialist 1st Class James E. Foehl",
+  "license": "Public domain",
+  "in_uniform": false,
+  "smiling": true
+ },
+ "bio": [
+  "Willie Brown was born December 2, 1940, in Yazoo City, Mississippi. He played end for four years at Grambling under Eddie Robinson, and when his college career ended in 1963 nobody drafted him, not the AFL and not the NFL.",
+  "Houston signed him as a free agent and cut him before the end of camp. Denver picked him up, and by the middle of his rookie year he was starting at cornerback. The next season he intercepted four passes in one game against the New York Jets to tie the all time record, finished with nine picks, made All AFL, and was named the outstanding defensive player of the AFL All Star Game.",
+  "In 1967 Denver traded him to Oakland, and that is when the rest of the football world found out. He led the Raiders with seven interceptions in his first year, picked off Pete Beathard in the AFL Championship Game, and the Raiders went to Super Bowl II.",
+  "Brown was 6-1 and 195 pounds, fast, aggressive and smart, and he is often called the first cornerback to really use the bump and run, getting his hands on receivers right at the line. He was the Raiders defensive captain for 10 of his 12 years in Oakland.",
+  "He was dangerous in January. He took an interception 50 yards for a touchdown against Miami in the 1970 playoffs, and 54 yards for a touchdown against Pittsburgh in the 1973 playoffs. In 12 Oakland seasons the Raiders played in three AFL and six AFC title games.",
+  "Then came Super Bowl XI on January 9, 1977. With the Raiders already well ahead, he stepped in front of a Fran Tarkenton pass meant for Sammy White and went 75 yards for a touchdown. Bill King's radio call gave him a nickname for life, Old Man Willie, and the return stood as a Super Bowl record for 29 years.",
+  "Over 16 seasons and 204 games he intercepted 54 passes for 472 yards and two touchdowns. He was named all league seven times, three as All AFL and four as All NFL, played in five AFL All Star Games and four Pro Bowls, and added seven more interceptions in the postseason.",
+  "When he stopped playing he coached the Raiders defensive backs from 1979 to 1988, helping develop Lester Hayes and Mike Haynes and winning rings in Super Bowls XV and XVIII. He became the head coach at Long Beach State in 1991, the last one the school ever had, coached at Jordan High School in Los Angeles in 1994, and came back to the Raiders in 1995 as director of staff development, a job he held until 2019.",
+  "He went into the Pro Football Hall of Fame in 1984, and he is on the AFL All Time Team, the NFL 1970s All Decade Team and the NFL 100th Anniversary All Time Team. Willie Brown died on October 21, 2019, in Tracy, California. He was 78."
+ ],
+ "why_clutch": [
+  "Brown did his best work when the lights were brightest. He had seven interceptions in 17 playoff games, returned them for 196 yards, and took three of them back for touchdowns, all in Oakland.",
+  "The 1970 pick six against Miami gave the Raiders the lead in a playoff win. The 1973 pick six against Pittsburgh killed a Steelers drive and blew the game open. And the 75 yarder in Super Bowl XI is the single most replayed play in Raiders history.",
+  "He also changed how the position is played. Bump and run corners today owe something to the undrafted end from Grambling who decided the best way to stop a receiver was to hit him before the route even started."
+ ],
+ "clutch_moments": [
+  {
+   "date": "1964 season",
+   "headline": "Four picks in one game",
+   "text": "Playing for Denver in his second season, Brown intercepted four passes against the New York Jets to tie the all time single game record, helping the Broncos to a 20-16 win.",
+   "video_id": ""
+  },
+  {
+   "date": "1967-12-31",
+   "headline": "A pick in the title game",
+   "text": "In his first season in Oakland, Brown intercepted Houston's Pete Beathard in the AFL Championship Game as the Raiders won 40-7 at the Oakland Coliseum.",
+   "video_id": ""
+  },
+  {
+   "date": "1970-12-27",
+   "headline": "Fifty yards the other way",
+   "text": "With the divisional playoff against Miami tied 7-7 in the third quarter, Bob Griese threw for Paul Warfield and Brown intercepted it, returning it 50 yards for a touchdown. The Raiders won 21-14.",
+   "video_id": ""
+  },
+  {
+   "date": "1973-12-22",
+   "headline": "Killing the Steelers drive",
+   "text": "Pittsburgh had just moved into Raiders territory when Brown intercepted Terry Bradshaw and went 54 yards for a touchdown. Oakland won the divisional playoff 33-14.",
+   "video_id": ""
+  },
+  {
+   "date": "1977-01-09",
+   "headline": "Old Man Willie",
+   "text": "Late in Super Bowl XI, Brown picked off Fran Tarkenton's pass for Sammy White and returned it 75 yards for a touchdown, putting the Raiders' 32-14 win out of reach. It stood as a Super Bowl record for 29 years.",
+   "video_id": "_6IYzrJhmTo"
+  }
+ ],
+ "quotes": [
+  {
+   "text": "My job was not catching passes. My job was to stop the receiver from catching it. If I could have played 15 or 20 years without an interception, that would have been fine. Anything beyond stopping a receiver, that’s gravy.",
+   "speaker": "Willie Brown",
+   "role": "Raiders cornerback",
+   "context": "on playing corner",
+   "source_url": "https://www.profootballhof.com/players/willie-brown/"
+  },
+  {
+   "text": "He (Tarkenton) looks and throws...intercepted by the Oakland Raiders Willie Brown at the 30, 40, 50...he’s going all the way!...Old Man Willie!...Touchdown Raiders!",
+   "speaker": "Bill King",
+   "role": "Raiders radio play by play voice",
+   "context": "calling the Super Bowl XI interception return",
+   "source_url": "https://en.wikipedia.org/wiki/Willie_Brown_(American_football)"
+  },
+  {
+   "text": "made up for the other Raiders who came before and didn't have a chance to participate on a winning Super Bowl team. This victory meant not only a lot to me, it meant a lot to the entire Raider organization.",
+   "speaker": "Willie Brown",
+   "role": "Raiders cornerback",
+   "context": "on winning Super Bowl XI",
+   "source_url": "https://en.wikipedia.org/wiki/Super_Bowl_XI"
+  },
+  {
+   "text": "The bottom line is these kids need help. ... If I can help on or off the field or in or out of the classroom, then I have made some kind of contribution.",
+   "speaker": "Willie Brown",
+   "role": "high school coach",
+   "context": "on coaching at Jordan High School in Los Angeles",
+   "source_url": "https://en.wikipedia.org/wiki/Willie_Brown_(American_football)"
+  },
+  {
+   "text": "Willie Brown was the epitome of the Raiders’ motto of ‘commitment to excellence’ that was integral to the team’s sustained success.",
+   "speaker": "David Baker",
+   "role": "Pro Football Hall of Fame president",
+   "context": "after Brown died in October 2019",
+   "source_url": "https://www.profootballhof.com/news/2019/10/willie-brown-1940-2019/"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_6IYzrJhmTo",
+   "title": "The Interception That Defined a Legend",
+   "channel": "NFL Films",
+   "oembed_ok": true
+  },
+  {
+   "id": "ve3HPvuFrlE",
+   "title": "A few minutes with Willie Brown | Pro Football Hall of Fame",
+   "channel": "Pro Football Hall of Fame",
+   "oembed_ok": true
+  },
+  {
+   "id": "Dpi4nGZ1wEQ",
+   "title": "Willie Brown | Pro Football Hall of Fame",
+   "channel": "Pro Football Hall of Fame",
+   "oembed_ok": true
+  },
+  {
+   "id": "Nq-kEM4yV1I",
+   "title": "Super Bowl XI | Raiders vs. Vikings | NFL Full Game",
+   "channel": "NFL",
+   "oembed_ok": true
+  }
+ ],
+ "stats": {
+  "group": "defense",
+  "label": "regular season interceptions",
+  "columns": [
+   "Year",
+   "Team",
+   "Lg",
+   "G",
+   "GS",
+   "Int",
+   "Yds",
+   "TD",
+   "Honors"
+  ],
+  "rows": [
+   [
+    "1963",
+    "DEN",
+    "AFL",
+    "8",
+    "6",
+    "1",
+    "0",
+    "0",
+    ""
+   ],
+   [
+    "1964",
+    "DEN",
+    "AFL",
+    "14",
+    "14",
+    "9",
+    "140",
+    "0",
+    "AFL All Star, AP 1st team"
+   ],
+   [
+    "1965",
+    "DEN",
+    "AFL",
+    "14",
+    "11",
+    "2",
+    "18",
+    "0",
+    "AFL All Star"
+   ],
+   [
+    "1966",
+    "DEN",
+    "AFL",
+    "14",
+    "14",
+    "3",
+    "37",
+    "0",
+    ""
+   ],
+   [
+    "1967",
+    "OAK",
+    "AFL",
+    "14",
+    "12",
+    "7",
+    "33",
+    "1",
+    "AFL All Star, AP 2nd team"
+   ],
+   [
+    "1968",
+    "OAK",
+    "AFL",
+    "14",
+    "14",
+    "2",
+    "27",
+    "1",
+    "AFL All Star, AP 1st team"
+   ],
+   [
+    "1969",
+    "OAK",
+    "AFL",
+    "14",
+    "14",
+    "5",
+    "111",
+    "0",
+    "AFL All Star, AP 1st team"
+   ],
+   [
+    "1970",
+    "OAK",
+    "NFL",
+    "8",
+    "7",
+    "3",
+    "0",
+    "0",
+    "Pro Bowl"
+   ],
+   [
+    "1971",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    "2",
+    "2",
+    "0",
+    "Pro Bowl, AP 1st team"
+   ],
+   [
+    "1972",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    "4",
+    "26",
+    "0",
+    "Pro Bowl, AP 2nd team"
+   ],
+   [
+    "1973",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    "3",
+    "-1",
+    "0",
+    "Pro Bowl, AP 1st team"
+   ],
+   [
+    "1974",
+    "OAK",
+    "NFL",
+    "9",
+    "9",
+    "1",
+    "31",
+    "0",
+    ""
+   ],
+   [
+    "1975",
+    "OAK",
+    "NFL",
+    "12",
+    "12",
+    "4",
+    "-1",
+    "0",
+    ""
+   ],
+   [
+    "1976",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    "3",
+    "25",
+    "0",
+    ""
+   ],
+   [
+    "1977",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    "4",
+    "24",
+    "0",
+    ""
+   ],
+   [
+    "1978",
+    "OAK",
+    "NFL",
+    "13",
+    "2",
+    "1",
+    "0",
+    "0",
+    ""
+   ]
+  ],
+  "bay_teams": [
+   "OAK"
+  ],
+  "career": [
+   "Career",
+   "",
+   "",
+   "204",
+   "185",
+   "54",
+   "472",
+   "2",
+   ""
+  ],
+  "source_url": "https://www.pro-football-reference.com/players/B/BrowWi01.htm",
+  "note": "Full career, including four seasons in Denver before the trade to Oakland. As a Raider he had 39 interceptions in 154 games. All Star means the AFL All Star Game. AP honors are AP All AFL before 1970 and AP All Pro after.",
+  "extra_tables": [
+   {
+    "title": "Postseason interceptions",
+    "columns": [
+     "Year",
+     "Team",
+     "Lg",
+     "G",
+     "GS",
+     "Int",
+     "Yds",
+     "TD"
+    ],
+    "rows": [
+     [
+      "1967",
+      "OAK",
+      "AFL",
+      "2",
+      "2",
+      "1",
+      "2",
+      "0"
+     ],
+     [
+      "1968",
+      "OAK",
+      "AFL",
+      "2",
+      "2",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "1969",
+      "OAK",
+      "AFL",
+      "2",
+      "2",
+      "1",
+      "15",
+      "0"
+     ],
+     [
+      "1970",
+      "OAK",
+      "NFL",
+      "2",
+      "2",
+      "1",
+      "50",
+      "1"
+     ],
+     [
+      "1972",
+      "OAK",
+      "NFL",
+      "1",
+      "1",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1973",
+      "OAK",
+      "NFL",
+      "2",
+      "2",
+      "2",
+      "54",
+      "1"
+     ],
+     [
+      "1975",
+      "OAK",
+      "NFL",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1976",
+      "OAK",
+      "NFL",
+      "3",
+      "3",
+      "1",
+      "75",
+      "1"
+     ],
+     [
+      "1977",
+      "OAK",
+      "NFL",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0"
+     ]
+    ],
+    "career": [
+     "Career",
+     "",
+     "",
+     "17",
+     "16",
+     "7",
+     "196",
+     "3"
+    ]
+   }
+  ]
+ },
+ "honors": [
+  "Super Bowl champion as a player (XI) and as an assistant coach (XV, XVIII)",
+  "AFL champion (1967)",
+  "3x first team All AFL (1964, 1968, 1969), 2x first team All Pro (1971, 1973)",
+  "5x AFL All Star (1964, 1965, 1967 to 1969), 4x Pro Bowl (1970 to 1973)",
+  "AFL All Time Team",
+  "NFL 1970s All Decade Team",
+  "NFL 100th Anniversary All Time Team",
+  "Pro Football Hall of Fame (1984)"
+ ],
+ "related_articles": [],
+ "sources": [
+  "https://www.pro-football-reference.com/players/B/BrowWi01.htm",
+  "https://web.archive.org/web/20251231103052/https://www.pro-football-reference.com/players/B/BrowWi01.htm",
+  "https://www.profootballhof.com/players/willie-brown/",
+  "https://www.profootballhof.com/news/2019/10/willie-brown-1940-2019/",
+  "https://www.profootballhof.com/news/brown-s-four-pick-game",
+  "https://en.wikipedia.org/wiki/Willie_Brown_(American_football)",
+  "https://en.wikipedia.org/wiki/1967_American_Football_League_Championship_Game",
+  "https://en.wikipedia.org/wiki/Super_Bowl_II",
+  "https://en.wikipedia.org/wiki/Super_Bowl_XI",
+  "https://en.wikipedia.org/wiki/1970%E2%80%9371_NFL_playoffs",
+  "https://en.wikipedia.org/wiki/1973%E2%80%9374_NFL_playoffs",
+  "https://commons.wikimedia.org/wiki/File:WillieBrown.jpg"
+ ],
+ "verified_on": "2026-11-30",
+ "our_take": [
+  "Close your eyes and say Willie Brown to any Raiders fan over 50 and they hear Bill King. Old Man Willie, going all the way. That run down the sideline at the Rose Bowl, with the whole Bay Area screaming at the radio, is the happiest 75 yards in our history.",
+  "But Willie was so much more than one play. Nobody drafted him, Houston cut him, and he turned into the meanest, smartest corner in football, the guy who put his hands on receivers at the line and dared quarterbacks to throw his way. He captained our defense for a decade and picked off big passes in big games again and again.",
+  "And he never really left. He coached our DBs, he coached kids in Los Angeles, and he came back to the Raiders and stayed for years. When he passed in 2019, it felt like losing a piece of the Coliseum itself. Commitment to excellence was a slogan for a lot of people. For Willie it was just how he lived."
+ ],
+ "gallery": []
+}

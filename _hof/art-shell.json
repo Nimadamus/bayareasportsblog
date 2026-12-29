@@ -1,0 +1,550 @@
+{
+ "slug": "art-shell",
+ "name": "Art Shell",
+ "nickname": "",
+ "team": "Oakland and Los Angeles Raiders",
+ "team_key": "lv",
+ "position": "Offensive Tackle",
+ "bay_years": "1968 to 1982",
+ "numbers": "78",
+ "inducted": "2026-11-30",
+ "sort": 62,
+ "dek": "The left tackle who shut out Jim Marshall in Super Bowl XI, then walked onto a Monday night sideline as the first Black head coach of the modern NFL.",
+ "meta_description": "Art Shell, Raiders left tackle 1968 to 1982: 8 Pro Bowls, two rings, Hall of Fame 1989, first Black head coach of the modern NFL. Stats, moments.",
+ "tiles": [
+  {
+   "value": "207",
+   "label": "Games played in 15 seasons with the Raiders"
+  },
+  {
+   "value": "8",
+   "label": "Pro Bowls"
+  },
+  {
+   "value": "3",
+   "label": "Super Bowl rings, two as a player and one as a coach"
+  },
+  {
+   "value": "1989",
+   "label": "Became the first Black head coach of the modern NFL era"
+  }
+ ],
+ "photo": {
+  "file": "assets/img/players/hof/art-shell.jpg",
+  "alt": "Art Shell in a Raiders cap and polo shirt during his second stint as Raiders head coach in 2006",
+  "caption": "Art Shell back with the Raiders as head coach in 2006.",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:Art_Shell_in_2006.jpg",
+  "author": "Keith Allison",
+  "license": "CC BY-SA 2.0",
+  "in_uniform": false,
+  "smiling": false
+ },
+ "bio": [
+  "Art Shell was born in Charleston, South Carolina, and was an all state player in both football and basketball at Bonds-Wilson High School in North Charleston. At Maryland State, now Maryland Eastern Shore, he starred on both offense and defense, made all conference three years, and was a Little All America as a senior in 1967.",
+  "The Raiders took him in the third round of the 1968 draft, the same year that brought George Atkinson and Ken Stabler to Oakland. He spent his first two seasons on special teams, and in his third year he won the starting job at left tackle. He did not give it back for more than a decade.",
+  "Shell and Gene Upshaw turned the left side of our line into the best in the league. Shell was just as good protecting the passer as he was opening holes, and a lot of people who watched those 1970s teams will tell you he was the finest of all the great Raiders linemen. He was first or second team All Pro six straight years, 1973 through 1978, and made eight Pro Bowls.",
+  "He was also always out there. Shell played in his first 156 pro games before a preseason injury in 1979 cost him five games. Then he started another streak of 51 straight that lasted until an injury midway through his final season in 1982. Fifteen seasons, 207 games, all of them in silver and black.",
+  "His masterpiece came in Super Bowl XI on January 9, 1977. Across from him was Jim Marshall, the Vikings great who played 20 years in the league. Marshall was credited with no tackles, no assists and no sacks. Oakland ran for 266 yards, and 27 of its 33 first half runs went to the left side, right behind Shell and Upshaw. When Al Davis presented him for the Hall of Fame, he called it a perfect game for a left tackle.",
+  "Shell won a second ring in Super Bowl XV, a 27-10 win over Philadelphia, and played in 23 postseason games in all, including eight AFL and AFC championship games. After he retired he coached the Raiders offensive line from 1983 until he was promoted in 1989, and won a third ring in Super Bowl XVIII.",
+  "On October 9, 1989, with the Raiders off to a 1-3 start, Al Davis promoted him to head coach. That made Shell the first African American head coach of the modern NFL era, and the first Black head coach in the league since Fritz Pollard in 1925. His debut came that same night on Monday Night Football, and the Raiders beat the Jets 14-7.",
+  "In 1990 his team went 12-4 and won the AFC West, and he picked up Coach of the Year honors. On January 13, 1991, the Raiders beat Cincinnati 20-10 in the divisional round, making Shell the first African American coach to lead a team to a conference championship game. Buffalo beat them a week later. He went 54-38 from 1989 to 1994 before Davis let him go after a 9-7 season, a move Davis later called a mistake.",
+  "Davis brought him back to coach in Oakland in 2006, but that team went 2-14 and it was his final season as a head coach. His career record finished at 56-52.",
+  "Shell went into the Pro Football Hall of Fame in 1989 and the College Football Hall of Fame in 2013. He is on the NFL 1970s All Decade Team and the NFL 100th Anniversary All Time Team."
+ ],
+ "why_clutch": [
+  "The biggest game of Shell's playing life is the one every lineman dreams about. Super Bowl XI, the whole country watching, a future Hall of Fame caliber pass rusher across from him, and the man went the entire afternoon without being credited with a single tackle.",
+  "The Raiders didn't hide what they were doing either. They ran left again and again, 27 times in the first half alone, because they knew Shell and Upshaw would win. That is what clutch looks like for a tackle: the coaches put the game on you and you deliver.",
+  "Then he did it again from the sideline. He took over a 1-3 team in the middle of a season on a Monday night, won that night, and a year later had the Raiders in the AFC Championship Game. Pressure never seemed to touch him."
+ ],
+ "clutch_moments": [
+  {
+   "date": "1970 season",
+   "headline": "Taking over left tackle",
+   "text": "After two seasons on special teams, Shell won the starting left tackle job in his third year and started all 14 games. He held the spot for more than a decade.",
+   "video_id": ""
+  },
+  {
+   "date": "1977-01-09",
+   "headline": "The perfect game",
+   "text": "In Super Bowl XI at the Rose Bowl, Shell blanked Vikings great Jim Marshall, who was credited with no tackles, no assists and no sacks. The Raiders rushed for 266 yards and won 32-14 for their first Super Bowl title.",
+   "video_id": "Nq-kEM4yV1I"
+  },
+  {
+   "date": "1981-01-25",
+   "headline": "Ring number two",
+   "text": "Shell anchored the line again as the Raiders beat Philadelphia 27-10 in Super Bowl XV at the Louisiana Superdome, becoming the first wild card team to win a Super Bowl.",
+   "video_id": "LDTaF4zzuto"
+  },
+  {
+   "date": "1989-10-09",
+   "headline": "Monday night history",
+   "text": "In his first game as head coach, the first by an African American head coach in the modern NFL era, Shell's Raiders beat the New York Jets 14-7 on Monday Night Football.",
+   "video_id": ""
+  },
+  {
+   "date": "1991-01-13",
+   "headline": "Into the AFC title game",
+   "text": "At the Los Angeles Memorial Coliseum, Shell's 12-4 Raiders beat Cincinnati 20-10 in the divisional round, making him the first African American head coach to take a team to a conference championship game.",
+   "video_id": ""
+  },
+  {
+   "date": "2006-02-11",
+   "headline": "Coming home",
+   "text": "Al Davis, who had said many times that firing Shell was a mistake, named him head coach again, this time with the team back in Oakland.",
+   "video_id": ""
+  }
+ ],
+ "quotes": [
+  {
+   "text": "Winning or losing often depends upon the mental approach of the team…I try and get myself 100 percent right mentally for every game.",
+   "speaker": "Art Shell",
+   "role": "Raiders left tackle",
+   "context": "on his preparation",
+   "source_url": "https://www.profootballhof.com/players/art-shell/"
+  },
+  {
+   "text": "On Jan. 9, 1977, in Super Bowl XI, when the Raiders won the world championship of pro football, Art Shell played a perfect game for a left tackle",
+   "speaker": "Al Davis",
+   "role": "Raiders owner",
+   "context": "presenting Shell for enshrinement in 1989",
+   "source_url": "https://www.profootballhof.com/news/gold-jacket-spotlight-art-shell-s-practically-perfect-day"
+  },
+  {
+   "text": "When somebody told me I had a perfect game, I was shocked because I had no idea Marshall had not been in on even one play",
+   "speaker": "Art Shell",
+   "role": "Raiders left tackle",
+   "context": "on Super Bowl XI",
+   "source_url": "https://www.profootballhof.com/news/gold-jacket-spotlight-art-shell-s-practically-perfect-day"
+  },
+  {
+   "text": "I mean, you could have had Godzilla over there; we were not going to lose that game.",
+   "speaker": "Art Shell",
+   "role": "Raiders left tackle",
+   "context": "on the Vikings front four in Super Bowl XI",
+   "source_url": "https://www.profootballhof.com/news/gold-jacket-spotlight-art-shell-s-practically-perfect-day"
+  },
+  {
+   "text": "The game (Art) had against Jim Marshall in the Super Bowl was just as good a game an offensive lineman could ever have",
+   "speaker": "Ron Wolf",
+   "role": "Hall of Fame executive and longtime Raiders front office man",
+   "context": "on Super Bowl XI",
+   "source_url": "https://www.profootballhof.com/news/gold-jacket-spotlight-art-shell-s-practically-perfect-day"
+  },
+  {
+   "text": "He (Davis) said, ‘I want you to know one thing: I am not hiring you because you are Black. I am hiring you because I feel that you are the best possible candidate for this job at this time.’",
+   "speaker": "Art Shell",
+   "role": "Raiders head coach",
+   "context": "at his introductory news conference, October 1989",
+   "source_url": "https://www.profootballhof.com/news/moments-in-nfl-history-art-shell-makes-nfl-history"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LDTaF4zzuto",
+   "title": "Art Shell talks about Super Bowl XV | Pro Football Hall of Fame",
+   "channel": "Pro Football Hall of Fame",
+   "oembed_ok": true
+  },
+  {
+   "id": "BYfOis2caeQ",
+   "title": "Art Shell Expected To Be Drafted Higher During 1968 Draft | My Draft Story | Las Vegas Raiders",
+   "channel": "Raiders",
+   "oembed_ok": true
+  },
+  {
+   "id": "b_QQaZdpr0k",
+   "title": "Art Shell Continues To Push for Change in the NFL Coaching Ranks | Las Vegas Raiders",
+   "channel": "Raiders",
+   "oembed_ok": true
+  },
+  {
+   "id": "vKnCtKMNmEI",
+   "title": "Art Shell recognizes volunteer | Pro Football Hall of Fame",
+   "channel": "Pro Football Hall of Fame",
+   "oembed_ok": true
+  },
+  {
+   "id": "Nq-kEM4yV1I",
+   "title": "Super Bowl XI | Raiders vs. Vikings | NFL Full Game",
+   "channel": "NFL",
+   "oembed_ok": true
+  }
+ ],
+ "stats": {
+  "group": "games",
+  "label": "regular season games and honors",
+  "columns": [
+   "Year",
+   "Team",
+   "Lg",
+   "G",
+   "GS",
+   "Honors"
+  ],
+  "rows": [
+   [
+    "1968",
+    "OAK",
+    "AFL",
+    "14",
+    "0",
+    ""
+   ],
+   [
+    "1969",
+    "OAK",
+    "AFL",
+    "14",
+    "1",
+    ""
+   ],
+   [
+    "1970",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    ""
+   ],
+   [
+    "1971",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    ""
+   ],
+   [
+    "1972",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    "Pro Bowl"
+   ],
+   [
+    "1973",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    "Pro Bowl"
+   ],
+   [
+    "1974",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    "Pro Bowl, AP 1st team"
+   ],
+   [
+    "1975",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    "Pro Bowl, AP 2nd team"
+   ],
+   [
+    "1976",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    "Pro Bowl"
+   ],
+   [
+    "1977",
+    "OAK",
+    "NFL",
+    "14",
+    "14",
+    "Pro Bowl, AP 1st team"
+   ],
+   [
+    "1978",
+    "OAK",
+    "NFL",
+    "16",
+    "16",
+    "Pro Bowl, AP 2nd team"
+   ],
+   [
+    "1979",
+    "OAK",
+    "NFL",
+    "11",
+    "11",
+    ""
+   ],
+   [
+    "1980",
+    "OAK",
+    "NFL",
+    "16",
+    "16",
+    "Pro Bowl"
+   ],
+   [
+    "1981",
+    "OAK",
+    "NFL",
+    "16",
+    "13",
+    ""
+   ],
+   [
+    "1982",
+    "RAI",
+    "NFL",
+    "8",
+    "0",
+    ""
+   ]
+  ],
+  "bay_teams": [
+   "OAK"
+  ],
+  "career": [
+   "Career",
+   "",
+   "",
+   "207",
+   "169",
+   "8 Pro Bowls"
+  ],
+  "source_url": "https://www.pro-football-reference.com/players/S/ShelAr00.htm",
+  "note": "Tackles don't keep box score stats, so this is his record of games, starts and honors. He played special teams in 1968 and 1969 before taking over at left tackle. RAI is the Los Angeles Raiders, 1982. AP honors are AP All Pro.",
+  "extra_tables": [
+   {
+    "title": "Postseason games",
+    "columns": [
+     "Year",
+     "Team",
+     "Lg",
+     "G",
+     "GS"
+    ],
+    "rows": [
+     [
+      "1968",
+      "OAK",
+      "AFL",
+      "1",
+      "0"
+     ],
+     [
+      "1969",
+      "OAK",
+      "AFL",
+      "2",
+      "0"
+     ],
+     [
+      "1970",
+      "OAK",
+      "NFL",
+      "2",
+      "2"
+     ],
+     [
+      "1972",
+      "OAK",
+      "NFL",
+      "1",
+      "1"
+     ],
+     [
+      "1973",
+      "OAK",
+      "NFL",
+      "2",
+      "2"
+     ],
+     [
+      "1974",
+      "OAK",
+      "NFL",
+      "2",
+      "2"
+     ],
+     [
+      "1975",
+      "OAK",
+      "NFL",
+      "2",
+      "2"
+     ],
+     [
+      "1976",
+      "OAK",
+      "NFL",
+      "3",
+      "3"
+     ],
+     [
+      "1977",
+      "OAK",
+      "NFL",
+      "2",
+      "2"
+     ],
+     [
+      "1980",
+      "OAK",
+      "NFL",
+      "4",
+      "4"
+     ],
+     [
+      "1982",
+      "RAI",
+      "NFL",
+      "2",
+      "0"
+     ]
+    ],
+    "career": [
+     "Career",
+     "",
+     "",
+     "23",
+     "18"
+    ]
+   },
+   {
+    "title": "Raiders head coaching record",
+    "columns": [
+     "Year",
+     "Team",
+     "W",
+     "L",
+     "T",
+     "Pct",
+     "Finish",
+     "Postseason"
+    ],
+    "rows": [
+     [
+      "1989",
+      "RAI",
+      "7",
+      "5",
+      "0",
+      ".583",
+      "3rd AFC West",
+      "Took over after a 1-3 start"
+     ],
+     [
+      "1990",
+      "RAI",
+      "12",
+      "4",
+      "0",
+      ".750",
+      "1st AFC West",
+      "Won divisional vs Bengals 20-10, lost AFC title game at Bills 51-3"
+     ],
+     [
+      "1991",
+      "RAI",
+      "9",
+      "7",
+      "0",
+      ".563",
+      "3rd AFC West",
+      "Lost wild card at Chiefs 10-6"
+     ],
+     [
+      "1992",
+      "RAI",
+      "7",
+      "9",
+      "0",
+      ".438",
+      "4th AFC West",
+      ""
+     ],
+     [
+      "1993",
+      "RAI",
+      "10",
+      "6",
+      "0",
+      ".625",
+      "2nd AFC West",
+      "Won wild card vs Broncos 42-24, lost divisional at Bills 29-23"
+     ],
+     [
+      "1994",
+      "RAI",
+      "9",
+      "7",
+      "0",
+      ".563",
+      "3rd AFC West",
+      ""
+     ],
+     [
+      "2006",
+      "OAK",
+      "2",
+      "14",
+      "0",
+      ".125",
+      "4th AFC West",
+      ""
+     ]
+    ],
+    "career": [
+     "Career",
+     "",
+     "56",
+     "52",
+     "0",
+     ".519",
+     "7 seasons",
+     "2 and 3 in the postseason"
+    ]
+   }
+  ]
+ },
+ "honors": [
+  "Super Bowl champion as a player (XI, XV) and as an assistant coach (XVIII)",
+  "2x first team All Pro (1974, 1977), 2x second team All Pro (1975, 1978)",
+  "8x Pro Bowl (1972 to 1978, 1980)",
+  "NFL 1970s All Decade Team",
+  "NFL 100th Anniversary All Time Team",
+  "First African American head coach of the modern NFL era (1989)",
+  "Coach of the Year honors (1990)",
+  "Pro Football Hall of Fame (1989)",
+  "College Football Hall of Fame (2013)"
+ ],
+ "related_articles": [],
+ "sources": [
+  "https://www.pro-football-reference.com/players/S/ShelAr00.htm",
+  "https://web.archive.org/web/20260109143804/https://www.pro-football-reference.com/players/S/ShelAr00.htm",
+  "https://www.pro-football-reference.com/coaches/ShelAr0.htm",
+  "https://web.archive.org/web/20260101085816/https://www.pro-football-reference.com/coaches/ShelAr0.htm",
+  "https://www.profootballhof.com/players/art-shell/",
+  "https://www.profootballhof.com/news/gold-jacket-spotlight-art-shell-s-practically-perfect-day",
+  "https://www.profootballhof.com/news/moments-in-nfl-history-art-shell-makes-nfl-history",
+  "https://en.wikipedia.org/wiki/Art_Shell",
+  "https://en.wikipedia.org/wiki/1968_Oakland_Raiders_season",
+  "https://en.wikipedia.org/wiki/Super_Bowl_XI",
+  "https://en.wikipedia.org/wiki/Super_Bowl_XV",
+  "https://en.wikipedia.org/wiki/1990%E2%80%9391_NFL_playoffs",
+  "https://en.wikipedia.org/wiki/List_of_Las_Vegas_Raiders_seasons",
+  "https://en.wikipedia.org/wiki/2006_Oakland_Raiders_season",
+  "https://commons.wikimedia.org/wiki/File:Art_Shell_in_2006.jpg"
+ ],
+ "verified_on": "2026-11-30",
+ "our_take": [
+  "Every Raiders fan who was around in the 70s knows where the ball was going when we needed yards: left. Behind 78 and 63. Art Shell was the anchor of that whole side, a huge man who moved like a basketball player, and he made the hard part of our offense look easy.",
+  "Super Bowl XI is the day we all point to. Jim Marshall was a legend and Art made him disappear. No tackles. Davis called it a perfect game, and when you watch it back you understand why the whole Bay Area finally got to celebrate a championship that afternoon.",
+  "Then he became something bigger than a great player. When Al Davis handed him the team in 1989, Art walked onto a Monday night field as the first Black head coach of the modern league and won. A year later he had us one game from the Super Bowl. He opened a door for a lot of coaches who came after him, and we're proud that it happened in silver and black.",
+  "He was loyal to this franchise for decades, as a player, line coach and head coach, and he came back to Oakland in 2006 because the Raiders asked. That's Art Shell. One of ours, always."
+ ],
+ "gallery": []
+}

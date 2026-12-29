@@ -1,0 +1,556 @@
+{
+ "slug": "jamaal-wilkes",
+ "name": "Jamaal Wilkes",
+ "nickname": "Silk",
+ "display_name": "Jamaal “Silk” Wilkes",
+ "team": "Golden State Warriors",
+ "team_key": "gs",
+ "position": "Forward",
+ "bay_years": "1974 to 1977",
+ "numbers": "41",
+ "inducted": "2026-11-30",
+ "sort": 83,
+ "dek": "A Berkeley born rookie who started by game nine, guarded Elvin Hayes in the Finals and helped bring us the 1975 title. Smooth as silk, from day one.",
+ "meta_description": "Jamaal Wilkes, Warriors forward 1974 to 1977: 1975 Rookie of the Year, 1975 NBA champion, Hall of Fame 2012. Stats, moments and quotes.",
+ "tiles": [
+  {
+   "value": "1975",
+   "label": "NBA champion and Rookie of the Year"
+  },
+  {
+   "value": "16.5",
+   "label": "Points per game as a Warrior"
+  },
+  {
+   "value": "8.2",
+   "label": "Rebounds per game as a Warrior"
+  },
+  {
+   "value": "4",
+   "label": "NBA championships"
+  }
+ ],
+ "photo": {
+  "file": "assets/img/players/hof/jamaal-wilkes.jpg",
+  "alt": "Jamaal Wilkes in a UCLA number 52 uniform shooting a jump shot",
+  "caption": "Number 52 at UCLA, 1971/72, the jumper we got to enjoy for three years. No free photo of him as a Warrior exists.",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:Jamaal_Wilkes_1971%E2%80%9372.png",
+  "author": "Associated Students of UCLA",
+  "license": "Public domain",
+  "in_uniform": false,
+  "smiling": false
+ },
+ "bio": [
+  "He was a Bay Area kid before he was anybody's star. Jamaal Wilkes was born Jackson Keith Wilkes on May 2, 1953, in Berkeley, where his father worked at the Oakland Naval Base before becoming a Baptist minister.",
+  "The family moved to Ventura when he was in second grade, and he grew up there before finishing high school in Santa Barbara. With Don Ford next to him, he led Santa Barbara High to 26 straight wins and was named the CIF Class AAAA Player of the Year.",
+  "At UCLA he played for John Wooden next to Bill Walton. A band member watching freshman practice called one of his moves smooth as silk, his teammates ran with it, and Dick Enberg put Silk on the air. The Bruins went 30 and 0 in each of his first two varsity seasons and won the 1972 and 1973 national titles. In three years his teams went 86 and 4.",
+  "He was a two time consensus first team All American and a three time first team Academic All American, and he graduated with a degree in economics. Golden State took him with the 11th pick in the 1974 draft.",
+  "He showed up to his first camp out of shape after filming the movie Cornbread, Earl and Me, and he was hard on himself about it. He went to the gym and to martial arts classes, and eight games into the season he was a starter.",
+  "At 6 foot 6 and slim, he played power forward next to Rick Barry, banging every night with Paul Silas and Spencer Haywood. He averaged 14.2 points and 8.2 rebounds, second on the team in both, and won NBA Rookie of the Year.",
+  "Hardly anyone expected anything from that team. Then came the playoffs. Wilkes averaged 15.0 points, took on Bob Love against Chicago and Elvin Hayes in the Finals, and we swept Washington four straight for the 1975 championship.",
+  "He kept getting better. In 1975/76 he averaged 17.8 points and 8.8 rebounds, made his first All Star Game, and earned the first of two straight All Defensive Second Team selections. We won 59 games that year and lost the West finals in seven.",
+  "After 1976/77 he signed with the Lakers as a free agent. He said money was not everything and that he needed a change of scenery, and it stung, because some local writers treated him like a deserter. With us he averaged 16.5 points and 8.2 rebounds over 240 games.",
+  "In Los Angeles he finally moved to small forward and won three more titles, in 1980, 1982 and 1985. In the clinching Game 6 of the 1980 Finals he scored 37 points with 10 rebounds on the night Magic Johnson played center. He made three All Star teams in all.",
+  "He finished with 14,664 points, 17.7 a game, and four rings. The Hall of Fame inducted him in 2012, presented by Walton, Barry, Kareem Abdul Jabbar and Magic. The Lakers and UCLA both retired his number 52. The ring he won first was won in Oakland."
+ ],
+ "why_clutch": [
+  "Silk never needed the ball to win you a game. He defended the other team's best forward, rebounded like a big man and hit the 20 foot jumper when the defense collapsed on Barry.",
+  "Look at the 1975 run. A rookie, playing out of position, assigned to Bob Love and then Elvin Hayes, and he still averaged 15.0 points in 17 playoff games. That sweep of Washington does not happen without him.",
+  "Wooden said he played the same consistent game all the time, and that is what clutch looked like for him. No hero ball, just the right play, again and again, in the biggest games of his life."
+ ],
+ "clutch_moments": [
+  {
+   "date": "1972",
+   "headline": "Silk in the title game",
+   "text": "As a UCLA sophomore he scored a season high 23 points on 11 of 16 shooting with 10 rebounds as the Bruins beat Florida State 81 to 76 to finish 30 and 0.",
+   "video_id": ""
+  },
+  {
+   "date": "1974",
+   "headline": "Drafted by his home region",
+   "text": "Golden State took the Berkeley born forward with the 11th overall pick, and he was starting by the ninth game of his rookie season.",
+   "video_id": ""
+  },
+  {
+   "date": "1975",
+   "headline": "Rookie of the Year",
+   "text": "Playing power forward at 6 foot 6, he averaged 14.2 points and 8.2 rebounds and won NBA Rookie of the Year.",
+   "video_id": ""
+  },
+  {
+   "date": "1975",
+   "headline": "Champions",
+   "text": "Wilkes averaged 15.0 points in the playoffs and drew praise for his defense on Bob Love and Elvin Hayes as the Warriors swept Washington in the Finals.",
+   "video_id": "Il_ZgXmgKWo"
+  },
+  {
+   "date": "1976",
+   "headline": "All Star and All Defense",
+   "text": "He raised his scoring to 17.8 points, made his first All Star Game and the All Defensive Second Team, then averaged 15.9 points in the playoffs as we reached the West finals.",
+   "video_id": ""
+  },
+  {
+   "date": "1980",
+   "headline": "37 in the clincher",
+   "text": "With the Lakers, he scored a career high 37 points with 10 rebounds in the title clinching Game 6 of the Finals against Philadelphia.",
+   "video_id": ""
+  },
+  {
+   "date": "2012",
+   "headline": "Hall of Fame",
+   "text": "Wilkes was inducted into the Naismith Memorial Basketball Hall of Fame, presented by Walton, Barry, Abdul Jabbar and Johnson.",
+   "video_id": ""
+  }
+ ],
+ "quotes": [
+  {
+   "text": "He's not flashy. But he gets the job done",
+   "speaker": "Rick Barry",
+   "role": "Warriors teammate",
+   "context": "on the rookie Wilkes battling bigger forwards",
+   "source_url": "https://en.wikipedia.org/wiki/Jamaal_Wilkes"
+  },
+  {
+   "text": "is so intelligent and fundamentally sound. He makes contributions even when he's not scoring. He's already a complete player",
+   "speaker": "Bill Bridges",
+   "role": "Warriors teammate",
+   "context": "on Wilkes as a rookie",
+   "source_url": "https://en.wikipedia.org/wiki/Jamaal_Wilkes"
+  },
+  {
+   "text": "I'm not going to sell tickets because I'm exciting or flashy, but if people appreciate good basketball, they might want to watch me",
+   "speaker": "Jamaal Wilkes",
+   "role": "Warriors forward",
+   "context": "on his own game",
+   "source_url": "https://en.wikipedia.org/wiki/Jamaal_Wilkes"
+  },
+  {
+   "text": "I would have the player be a good student, polite, courteous, a good team player, a good defensive player and rebounder, a good inside player and outside shooter. Why not just take Jamaal Wilkes and let it go at that.",
+   "speaker": "John Wooden",
+   "role": "UCLA coach",
+   "context": "describing his ideal player",
+   "source_url": "https://en.wikipedia.org/wiki/Jamaal_Wilkes"
+  },
+  {
+   "text": "Jamaal Wilkes had an unbelievable game",
+   "speaker": "Magic Johnson",
+   "role": "Lakers teammate",
+   "context": "on Game 6 of the 1980 Finals",
+   "source_url": "https://en.wikipedia.org/wiki/Jamaal_Wilkes"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Il_ZgXmgKWo",
+   "title": "Jamaal Wilkes' Basketball Hall of Fame Enshrinement Speech",
+   "channel": "OfficialHoophall",
+   "oembed_ok": true
+  },
+  {
+   "id": "eA3rcz7kqtI",
+   "title": "Jamaal Wilkes: Hall of Famer",
+   "channel": "Golden State Warriors",
+   "oembed_ok": true
+  },
+  {
+   "id": "o37f1cgL0Zo",
+   "title": "Jamaal Wilkes Career Highlights",
+   "channel": "NBA",
+   "oembed_ok": true
+  },
+  {
+   "id": "1D5_bOTuxEk",
+   "title": "Warriors' Jamaal Wilkes shares memories of 'totally selfless' Al Attles",
+   "channel": "NBC Sports Bay Area & California",
+   "oembed_ok": true
+  },
+  {
+   "id": "XxlPWIeuF50",
+   "title": "Jamaal Wilkes, 60 Days of Summer 2015",
+   "channel": "OfficialHoophall",
+   "oembed_ok": true
+  }
+ ],
+ "stats": {
+  "group": "basketball",
+  "label": "regular season, per game",
+  "note": "Per game averages except G. Warriors only, 240 games: 16.5 points and 8.2 rebounds, shooting .461.",
+  "source_url": "https://www.basketball-reference.com/players/w/wilkeja01.html",
+  "bay_teams": [
+   "GS"
+  ],
+  "columns": [
+   "Year",
+   "Team",
+   "G",
+   "MP",
+   "PTS",
+   "REB",
+   "AST",
+   "STL",
+   "BLK",
+   "FG%",
+   "FT%"
+  ],
+  "rows": [
+   [
+    "1974/75",
+    "GS",
+    "82",
+    "30.7",
+    "14.2",
+    "8.2",
+    "2.2",
+    "1.3",
+    "0.3",
+    ".442",
+    ".734"
+   ],
+   [
+    "1975/76",
+    "GS",
+    "82",
+    "33.1",
+    "17.8",
+    "8.8",
+    "2.0",
+    "1.2",
+    "0.4",
+    ".463",
+    ".772"
+   ],
+   [
+    "1976/77",
+    "GS",
+    "76",
+    "33.9",
+    "17.7",
+    "7.6",
+    "2.8",
+    "1.7",
+    "0.2",
+    ".478",
+    ".797"
+   ],
+   [
+    "1977/78",
+    "LAL",
+    "51",
+    "29.2",
+    "12.9",
+    "7.5",
+    "3.6",
+    "1.5",
+    "0.4",
+    ".440",
+    ".716"
+   ],
+   [
+    "1978/79",
+    "LAL",
+    "82",
+    "35.5",
+    "18.6",
+    "7.4",
+    "2.8",
+    "1.6",
+    "0.3",
+    ".504",
+    ".751"
+   ],
+   [
+    "1979/80",
+    "LAL",
+    "82",
+    "37.9",
+    "20.0",
+    "6.4",
+    "3.0",
+    "1.6",
+    "0.3",
+    ".535",
+    ".808"
+   ],
+   [
+    "1980/81",
+    "LAL",
+    "81",
+    "37.4",
+    "22.6",
+    "5.4",
+    "2.9",
+    "1.5",
+    "0.4",
+    ".526",
+    ".758"
+   ],
+   [
+    "1981/82",
+    "LAL",
+    "82",
+    "35.4",
+    "21.1",
+    "4.8",
+    "1.7",
+    "1.1",
+    "0.3",
+    ".525",
+    ".732"
+   ],
+   [
+    "1982/83",
+    "LAL",
+    "80",
+    "31.9",
+    "19.6",
+    "4.3",
+    "2.3",
+    "0.8",
+    "0.2",
+    ".530",
+    ".757"
+   ],
+   [
+    "1983/84",
+    "LAL",
+    "75",
+    "33.4",
+    "17.3",
+    "4.5",
+    "2.9",
+    "1.0",
+    "0.5",
+    ".514",
+    ".743"
+   ],
+   [
+    "1984/85",
+    "LAL",
+    "42",
+    "18.1",
+    "8.3",
+    "2.2",
+    "1.0",
+    "0.5",
+    "0.1",
+    ".488",
+    ".773"
+   ],
+   [
+    "1985/86",
+    "LAC",
+    "13",
+    "15.0",
+    "5.8",
+    "2.2",
+    "1.2",
+    "0.5",
+    "0.2",
+    ".400",
+    ".815"
+   ]
+  ],
+  "career": [
+   "Career",
+   "",
+   "828",
+   "32.9",
+   "17.7",
+   "6.2",
+   "2.5",
+   "1.3",
+   "0.3",
+   ".499",
+   ".759"
+  ],
+  "extra_tables": [
+   {
+    "title": "Playoffs, per game",
+    "columns": [
+     "Year",
+     "Team",
+     "G",
+     "MP",
+     "PTS",
+     "REB",
+     "AST",
+     "STL",
+     "BLK",
+     "FG%",
+     "FT%"
+    ],
+    "rows": [
+     [
+      "1974/75",
+      "GS",
+      "17",
+      "29.6",
+      "15.0",
+      "7.0",
+      "1.6",
+      "1.5",
+      "0.8",
+      ".446",
+      ".702"
+     ],
+     [
+      "1975/76",
+      "GS",
+      "13",
+      "34.6",
+      "15.9",
+      "7.9",
+      "2.2",
+      "0.9",
+      "0.6",
+      ".430",
+      ".778"
+     ],
+     [
+      "1976/77",
+      "GS",
+      "10",
+      "34.6",
+      "15.5",
+      "8.0",
+      "1.6",
+      "1.6",
+      "0.6",
+      ".429",
+      ".821"
+     ],
+     [
+      "1977/78",
+      "LAL",
+      "3",
+      "36.0",
+      "12.0",
+      "8.7",
+      "2.7",
+      "1.0",
+      "0.3",
+      ".469",
+      ".545"
+     ],
+     [
+      "1978/79",
+      "LAL",
+      "8",
+      "38.4",
+      "18.4",
+      "8.5",
+      "2.0",
+      "1.9",
+      "0.3",
+      ".477",
+      ".676"
+     ],
+     [
+      "1979/80",
+      "LAL",
+      "16",
+      "40.8",
+      "20.3",
+      "8.0",
+      "3.0",
+      "1.5",
+      "0.3",
+      ".476",
+      ".815"
+     ],
+     [
+      "1980/81",
+      "LAL",
+      "3",
+      "37.7",
+      "18.0",
+      "2.7",
+      "1.3",
+      "0.3",
+      "0.3",
+      ".438",
+      ".667"
+     ],
+     [
+      "1981/82",
+      "LAL",
+      "14",
+      "38.2",
+      "20.0",
+      "5.0",
+      "2.6",
+      "1.1",
+      "0.2",
+      ".502",
+      ".776"
+     ],
+     [
+      "1982/83",
+      "LAL",
+      "15",
+      "39.3",
+      "19.9",
+      "6.0",
+      "3.4",
+      "1.3",
+      "0.7",
+      ".498",
+      ".614"
+     ],
+     [
+      "1983/84",
+      "LAL",
+      "14",
+      "14.0",
+      "4.5",
+      "1.9",
+      "0.6",
+      "0.3",
+      "0.1",
+      ".400",
+      ".636"
+     ]
+    ],
+    "career": [
+     "Career",
+     "",
+     "113",
+     "33.6",
+     "16.1",
+     "6.4",
+     "2.2",
+     "1.2",
+     "0.5",
+     ".465",
+     ".727"
+    ]
+   }
+  ]
+ },
+ "honors": [
+  "Naismith Memorial Basketball Hall of Fame (2012)",
+  "4x NBA champion (1975, 1980, 1982, 1985)",
+  "NBA Rookie of the Year (1975)",
+  "3x NBA All Star (1976, 1981, 1983)",
+  "2x NBA All Defensive Second Team (1976, 1977)",
+  "2x NCAA champion with UCLA (1972, 1973)",
+  "2x consensus first team All American",
+  "Number 52 retired by the Los Angeles Lakers and UCLA"
+ ],
+ "our_take": [
+  "Jamaal Wilkes was born in Berkeley, and for three seasons he came home and played like he had never left. The 1975 Warriors are the most beloved upset in our history, and the rookie at power forward was a big reason why.",
+  "Everybody remembers Barry, and they should. But somebody had to guard Elvin Hayes, somebody had to rebound against men 50 pounds heavier, and somebody had to hit the open jumper when the defense loaded up on Rick. That was Silk, at 21, starting by game nine.",
+  "Yes, he left for Los Angeles, and yes, it hurt. Time fixes things like that. He won three more rings down there, but the first one, the one that taught him how to win, came from Oakland.",
+  "Smooth, quiet, smart, never flashy. He is exactly the kind of player Wooden described when he described the perfect one. We are proud to have had him, and prouder to put him here."
+ ],
+ "related_articles": [
+  "articles/warriors-championship-history.html",
+  "articles/bay-area-sports-history.html"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jamaal_Wilkes",
+  "https://www.basketball-reference.com/players/w/wilkeja01.html",
+  "https://commons.wikimedia.org/wiki/File:Jamaal_Wilkes_1971%E2%80%9372.png"
+ ],
+ "verified_on": "2026-11-30"
+}

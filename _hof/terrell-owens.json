@@ -1,0 +1,379 @@
+{
+ "slug": "terrell-owens",
+ "name": "Terrell Owens",
+ "nickname": "T.O.",
+ "team": "San Francisco 49ers",
+ "team_key": "niners",
+ "position": "Wide Receiver",
+ "bay_years": "1996 to 2003",
+ "numbers": "81",
+ "inducted": "2026-11-30",
+ "sort": 59,
+ "dek": "The kid who grew up wanting to be Jerry Rice, caught The Catch II, and once caught 20 passes in a single afternoon.",
+ "meta_description": "Terrell Owens, 49ers receiver 1996 to 2003: The Catch II, a 20 catch game, 8,572 yards and 81 touchdowns in red and gold. Hall of Fame 2018.",
+ "tiles": [
+  {
+   "value": "20",
+   "label": "Catches against Chicago on December 17, 2000, an NFL record at the time"
+  },
+  {
+   "value": "8,572",
+   "label": "Receiving yards as a 49er"
+  },
+  {
+   "value": "81",
+   "label": "Touchdown catches as a 49er"
+  },
+  {
+   "value": "153",
+   "label": "Career touchdown catches"
+  }
+ ],
+ "photo": {
+  "file": "assets/img/players/hof/terrell-owens.jpg",
+  "alt": "Terrell Owens smiling in a navy suit and pink tie on stage in 2017",
+  "caption": "Terrell Owens at the Collision conference in New Orleans in May 2017.",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:Terrell_Owens_2017-05-02_(34255853692)_(cropped).jpg",
+  "author": "Collision Conf",
+  "license": "CC BY 2.0",
+  "in_uniform": false,
+  "smiling": true
+ },
+ "bio": [
+  "Terrell Owens was born on December 7, 1973, in Alexander City, Alabama, to Marilyn Heard, and was raised partly by his grandmother. The player he idolized growing up was Jerry Rice.",
+  "At the University of Tennessee at Chattanooga he played football and basketball and ran track.",
+  "The 49ers drafted him in the third round in 1996, 89th overall. His first touchdown came on October 20, 1996, a 45 yard catch from Steve Young against Cincinnati, and he finished his rookie year with 35 catches for 520 yards and four touchdowns.",
+  "When Rice got hurt in 1997, Owens took his spot in the lineup, beating out J.J. Stokes for the job. He had 936 yards and eight touchdowns, and he scored his first playoff touchdown in a divisional round win over Minnesota.",
+  "In 1998 he went over 1,000 yards for the first time, 67 catches for 1,097 yards and 14 touchdowns. Then came the wild card game against Green Bay, a team that had beaten us five straight times. Owens dropped several passes that day, Young kept going back to him, and he caught the winning touchdown with three seconds left. We won 30 to 27. It became The Catch II.",
+  "On September 24, 2000, in Dallas, he twice ran to the star at midfield to celebrate. George Teague got ejected after going after him, and Steve Mariucci suspended Owens for a week.",
+  "On December 17, 2000, he caught 20 passes for 283 yards in a 17 to 0 win over Chicago, breaking a 50 year old record held by Tom Fears. He finished that year with 97 catches for 1,451 yards and 13 touchdowns, then had 93 for 1,412 and 16 touchdowns in 2001 and 100 for 1,300 and 13 in 2002.",
+  "On Monday Night Football in Seattle on October 14, 2002, he pulled a Sharpie out of his sock, signed the touchdown ball and handed it to his financial adviser. We won 28 to 21.",
+  "On January 5, 2003, the 49ers trailed the Giants 38 to 14 in a wild card game and came back to win 39 to 38. Owens caught two touchdowns and two two point conversions in that comeback.",
+  "After one more season, 80 catches for 1,102 yards and nine touchdowns in 2003, he left in March 2004 after a trade dispute that ended with him in Philadelphia. In San Francisco he caught 592 passes for 8,572 yards and 81 touchdowns.",
+  "He went on to play for Philadelphia, Dallas, Buffalo and Cincinnati, and finished his career with 1,078 catches, 15,934 yards and 153 touchdowns.",
+  "He was elected to the Pro Football Hall of Fame in 2018, on his third year on the ballot. He chose not to go to Canton and gave his speech on August 4, 2018, at McKenzie Arena on his old campus in Chattanooga."
+ ],
+ "our_take": [
+  "We knew T.O. before everybody else had an opinion about him. To us he was the skinny kid from Alabama who grew up wanting to be Jerry Rice and then actually got to line up next to him.",
+  "January 3, 1999 is all you need. Green Bay had owned us. He dropped balls all game. Steve kept throwing to him anyway, and with three seconds left he caught it and Candlestick lost its mind. Some of us still haven't come down.",
+  "Then he became the most dangerous receiver in football while wearing our uniform. Twenty catches in one game. Three straight years of over 1,400 yards or 100 catches. The Sharpie, the star in Dallas, all of it. Some people rolled their eyes. We were just happy he was ours.",
+  "He left loud, and he went into the Hall his own way, in Chattanooga instead of Canton. But the first 81 touchdowns of his career came in red and gold, and when Jerry Rice says T.O. is the guy he would want with him in an alley, that's good enough for us."
+ ],
+ "why_clutch": [
+  "The Catch II is one of the defining plays in 49ers history: after a rough day with drops, Owens caught the winning 25 yard touchdown from Steve Young with three seconds left to beat Green Bay 30 to 27 in the 1998 wild card round.",
+  "He produced at a historic level, with a record 20 catch game against Chicago in 2000 and three straight seasons from 2000 to 2002 of at least 93 catches, 1,300 yards and 13 touchdowns.",
+  "In the January 2003 wild card game against the Giants he caught two touchdowns and two two point conversions as the 49ers came back from 24 points down to win 39 to 38.",
+  "He scored his first playoff touchdown in his second season, in a divisional round win over Minnesota after filling in for an injured Jerry Rice."
+ ],
+ "clutch_moments": [
+  {
+   "date": "1996-10-20",
+   "headline": "First touchdown",
+   "text": "As a rookie, Owens caught a 45 yard touchdown from Steve Young against Cincinnati, the first of 81 he would score as a 49er.",
+   "video_id": ""
+  },
+  {
+   "date": "1999-01-03",
+   "headline": "The Catch II",
+   "text": "After dropping several passes, Owens caught Steve Young's 25 yard touchdown with three seconds left, and the 49ers beat Green Bay 30 to 27 after five straight losses to the Packers.",
+   "video_id": "UI4h-4p3FKI"
+  },
+  {
+   "date": "2000-12-17",
+   "headline": "Twenty catches",
+   "text": "Owens caught 20 passes for 283 yards in a 17 to 0 win over Chicago, breaking Tom Fears's 50 year old single game record.",
+   "video_id": "G8-zHyG77vc"
+  },
+  {
+   "date": "2002-10-14",
+   "headline": "The Sharpie",
+   "text": "On Monday Night Football in Seattle he pulled a Sharpie from his sock, signed his touchdown ball, and the 49ers won 28 to 21.",
+   "video_id": ""
+  },
+  {
+   "date": "2003-01-05",
+   "headline": "Comeback against the Giants",
+   "text": "Down 38 to 14, the 49ers stormed back to win 39 to 38 in the wild card round, with Owens catching two touchdowns and two two point conversions.",
+   "video_id": ""
+  },
+  {
+   "date": "2018-08-04",
+   "headline": "A Hall of Fame speech his way",
+   "text": "Owens gave his Hall of Fame speech at McKenzie Arena in Chattanooga, calling his mother the real Hall of Famer.",
+   "video_id": "YB-z82jW_5E"
+  }
+ ],
+ "quotes": [
+  {
+   "text": "Instead of me having a breakdown, I'm focusing on me having a breakthrough.",
+   "speaker": "Terrell Owens",
+   "role": "49ers wide receiver",
+   "context": "Hall of Fame enshrinement speech, 2018",
+   "source_url": "https://www.profootballhof.com/players/terrell-owens/"
+  },
+  {
+   "text": "I would probably say Terrell Owens because I knew that if I went into an alley with this guy, this guy had my back,",
+   "speaker": "Jerry Rice",
+   "role": "49ers Hall of Fame receiver",
+   "context": "on The Greg Papa Show, 2018",
+   "source_url": "https://www.nbcsportsbayarea.com/nfl/terrell-owens-thanks-jerry-rice-in-hall-of-fame-speech/1270863/"
+  },
+  {
+   "text": "I don't need a gold jacket to make me feel at peace,",
+   "speaker": "Terrell Owens",
+   "role": "49ers wide receiver",
+   "context": "Hall of Fame weekend, 2018",
+   "source_url": "https://www.nfl.com/news/terrell-owens-stays-true-to-edgy-defiant-reputation-in-speech-0ap3000000945009"
+  },
+  {
+   "text": "But Mama, you are the real Hall of Famer.",
+   "speaker": "Terrell Owens",
+   "role": "49ers wide receiver",
+   "context": "speaking to his mother during his Hall of Fame speech, 2018",
+   "source_url": "https://abc7news.com/post/terrell-owens-gives-emotional-speech-at-alma-mater-during-hall-of-fame-weekend/3893441/"
+  },
+  {
+   "text": "I'm proud of who I am,",
+   "speaker": "Terrell Owens",
+   "role": "49ers wide receiver",
+   "context": "Hall of Fame speech, 2018",
+   "source_url": "https://abc7news.com/post/terrell-owens-gives-emotional-speech-at-alma-mater-during-hall-of-fame-weekend/3893441/"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UI4h-4p3FKI",
+   "title": "The Catch II: Green Bay Packers vs. San Francisco 49ers, 1998 NFC Wild Card Game Highlights",
+   "channel": "NFL",
+   "oembed_ok": true
+  },
+  {
+   "id": "G8-zHyG77vc",
+   "title": "T.O. 20 Catch Game! (Bears vs. 49ers 2000, Week 16)",
+   "channel": "NFL Throwback",
+   "oembed_ok": true
+  },
+  {
+   "id": "tSiyFVekDoE",
+   "title": "Terrell Owens' Best Play of Every Season",
+   "channel": "NFL",
+   "oembed_ok": true
+  },
+  {
+   "id": "FLJWRqBwO0w",
+   "title": "Best of Terrell Owens' Hall of Fame Speech",
+   "channel": "NFL",
+   "oembed_ok": true
+  },
+  {
+   "id": "YB-z82jW_5E",
+   "title": "Terrell Owens 2018 Pro Football Hall of Fame speech",
+   "channel": "ESPN",
+   "oembed_ok": true
+  }
+ ],
+ "stats": {
+  "group": "receiving",
+  "label": "regular season receiving",
+  "columns": [
+   "Year",
+   "Team",
+   "G",
+   "Rec",
+   "Yds",
+   "Avg",
+   "Lng",
+   "TD"
+  ],
+  "rows": [
+   [
+    "1996",
+    "SF",
+    "16",
+    "35",
+    "520",
+    "14.9",
+    "46",
+    "4"
+   ],
+   [
+    "1997",
+    "SF",
+    "16",
+    "60",
+    "936",
+    "15.6",
+    "56",
+    "8"
+   ],
+   [
+    "1998",
+    "SF",
+    "16",
+    "67",
+    "1097",
+    "16.4",
+    "79",
+    "14"
+   ],
+   [
+    "1999",
+    "SF",
+    "14",
+    "60",
+    "754",
+    "12.6",
+    "36",
+    "4"
+   ],
+   [
+    "2000",
+    "SF",
+    "14",
+    "97",
+    "1451",
+    "15.0",
+    "69",
+    "13"
+   ],
+   [
+    "2001",
+    "SF",
+    "16",
+    "93",
+    "1412",
+    "15.2",
+    "60",
+    "16"
+   ],
+   [
+    "2002",
+    "SF",
+    "14",
+    "100",
+    "1300",
+    "13.0",
+    "76",
+    "13"
+   ],
+   [
+    "2003",
+    "SF",
+    "15",
+    "80",
+    "1102",
+    "13.8",
+    "75",
+    "9"
+   ],
+   [
+    "2004",
+    "PHI",
+    "14",
+    "77",
+    "1200",
+    "15.6",
+    "59",
+    "14"
+   ],
+   [
+    "2005",
+    "PHI",
+    "7",
+    "47",
+    "763",
+    "16.2",
+    "91",
+    "6"
+   ],
+   [
+    "2006",
+    "DAL",
+    "16",
+    "85",
+    "1180",
+    "13.9",
+    "56",
+    "13"
+   ],
+   [
+    "2007",
+    "DAL",
+    "15",
+    "81",
+    "1355",
+    "16.7",
+    "52",
+    "15"
+   ],
+   [
+    "2008",
+    "DAL",
+    "16",
+    "69",
+    "1052",
+    "15.2",
+    "75",
+    "10"
+   ],
+   [
+    "2009",
+    "BUF",
+    "16",
+    "55",
+    "829",
+    "15.1",
+    "98",
+    "5"
+   ],
+   [
+    "2010",
+    "CIN",
+    "14",
+    "72",
+    "983",
+    "13.6",
+    "78",
+    "9"
+   ]
+  ],
+  "bay_teams": [
+   "SF"
+  ],
+  "career": [
+   "Career",
+   "",
+   "219",
+   "1078",
+   "15934",
+   "14.8",
+   "98",
+   "153"
+  ],
+  "note": "With the 49ers from 1996 to 2003: 592 catches, 8,572 yards and 81 touchdowns. Rushing stats are not included.",
+  "source_url": "https://www.nfl.com/players/terrell-owens/stats/career"
+ },
+ "honors": [
+  "Pro Football Hall of Fame (2018)",
+  "6x Pro Bowl",
+  "5x All Pro (2000, 2001, 2002, 2004, 2007)",
+  "NFL 2000s All Decade Team",
+  "NFL single game receptions record, 20 (2000)"
+ ],
+ "related_articles": [
+  "jerry-rice.html",
+  "steve-young.html"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Terrell_Owens",
+  "https://www.profootballhof.com/players/terrell-owens/",
+  "https://www.nfl.com/players/terrell-owens/stats/career",
+  "https://en.wikipedia.org/wiki/The_Catch_II",
+  "https://en.wikipedia.org/wiki/2002_San_Francisco_49ers_season",
+  "https://www.nbcsportsbayarea.com/nfl/terrell-owens-thanks-jerry-rice-in-hall-of-fame-speech/1270863/",
+  "https://www.nfl.com/news/terrell-owens-stays-true-to-edgy-defiant-reputation-in-speech-0ap3000000945009",
+  "https://abc7news.com/post/terrell-owens-gives-emotional-speech-at-alma-mater-during-hall-of-fame-weekend/3893441/",
+  "https://commons.wikimedia.org/wiki/File:Terrell_Owens_2017-05-02_(34255853692)_(cropped).jpg"
+ ],
+ "verified_on": "2026-11-30"
+}

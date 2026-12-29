@@ -1,0 +1,515 @@
+{
+ "slug": "don-nelson",
+ "name": "Don Nelson",
+ "nickname": "Nellie",
+ "display_name": "Don “Nellie” Nelson",
+ "team": "Golden State Warriors",
+ "team_key": "gs",
+ "position": "Head coach",
+ "bay_years": "1988 to 1995 and 2006 to 2010",
+ "numbers": "",
+ "inducted": "2026-11-30",
+ "sort": 84,
+ "dek": "He gave us Run TMC, gave us We Believe, pushed us to draft Steph Curry and won his record setting 1,333rd game in a Warriors jacket. Nellie Ball was ours.",
+ "meta_description": "Don Nelson, Warriors head coach across Run TMC and We Believe: 422 Golden State wins, 1,335 career wins, Hall of Fame 2012. Stats and moments.",
+ "tiles": [
+  {
+   "value": "422",
+   "label": "Wins as Warriors head coach"
+  },
+  {
+   "value": "1,335",
+   "label": "Career NBA coaching wins"
+  },
+  {
+   "value": "3",
+   "label": "Coach of the Year awards"
+  },
+  {
+   "value": "67 and 15",
+   "label": "Dallas record when our 8 seed beat them"
+  }
+ ],
+ "photo": {
+  "file": "assets/img/players/hof/don-nelson.jpg",
+  "alt": "Don Nelson in a dark suit crouched on the Warriors sideline during a home game against the Suns",
+  "caption": "On our sideline against Phoenix, March 15, 2009.",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:Don_Nelson_at_Suns_at_Warriors_3-15-09_1.jpg",
+  "author": "BrokenSphere",
+  "license": "CC BY-SA 3.0",
+  "in_uniform": false,
+  "smiling": false
+ },
+ "bio": [
+  "Some coaches run a system. Don Nelson ran experiments, and for 11 seasons the Warriors were his lab. Run TMC, small ball before anybody called it that, We Believe, and the draft pick that changed everything. All of it runs through Nellie.",
+  "He was born May 15, 1940, in Muskegon, Michigan, and grew up on his grandfather's farm near Sherrard, Illinois, learning to shoot at a bicycle wheel nailed to a shed. He starred at Rock Island High and the University of Iowa, then won five NBA championships as a player with the Boston Celtics, who retired his number 19.",
+  "He started coaching in Milwaukee in 1976, and that is where Nellie Ball was born. The Bucks won seven straight division titles, he pioneered the point forward, and he won Coach of the Year in 1983 and 1985.",
+  "In 1988 he came to Golden State as head coach and vice president, and the turnaround was immediate. His first team went 43 and 39, a 23 game jump, with Chris Mullin scoring 26.5 a night and Mitch Richmond winning Rookie of the Year. Then that seventh seed went into Utah and knocked out the Jazz.",
+  "With Tim Hardaway added, he turned Mullin, Richmond and Hardaway loose in a run and gun attack the league had never seen. Run TMC sold out every home game in 1990/91 and upset the Spurs as a seventh seed. All three are in the Hall of Fame now, and so is the man who drew it up.",
+  "He traded Richmond for size in November 1991, and the team won 55 games that season, earning Nellie his third Coach of the Year award. He also drafted Latrell Sprewell in 1992, and his 1993/94 team won 50.",
+  "The first stint ended badly. He traded for Chris Webber in the 1993 draft, the two clashed over Webber playing center, Webber was dealt on November 7, 1994, and Nelson resigned on February 13, 1995. The Warriors then missed the playoffs for 12 straight seasons.",
+  "He came back on August 29, 2006, with Mullin running the front office. Midseason they traded for Stephen Jackson and Al Harrington, and the team caught fire, closing 16 and 5 to sneak in as the eighth seed. Monta Ellis was named Most Improved Player.",
+  "Then We Believe happened. Dallas, his old team, had gone 67 and 15. We beat them in six, the first eight seed ever to win a best of seven series and by record the biggest upset in NBA playoff history. Oracle Arena had never been louder, and it was the franchise's first series win since 1991.",
+  "He kept going. The 2007/08 team won 48 games, the most since 1993/94, and Webber came home for a final nine games. When the team slid to 29 and 53, Nelson pushed for Stephen Curry with the seventh pick in 2009. On April 7, 2010, against Minnesota, he won his 1,333rd game and passed Lenny Wilkens for the most wins in NBA history.",
+  "He resigned on September 23, 2010, with 422 wins in 11 Warriors seasons and 1,335 overall. He was inducted into the Naismith Memorial Basketball Hall of Fame in 2012. He coached Team USA to gold at the 1994 World Championship. He even married his wife Joy at the Oakland Coliseum in 1991.",
+  "Don Nelson died on August 9, 2026, at 86. The tributes came from Steve Kerr and Steph Curry, and both said the same thing in different words: so much of the game we love now started with him."
+ ],
+ "why_clutch": [
+  "Nellie's clutch was the matchup nobody else would try. Three guards and two forwards with Rod Higgins at center. He found a way to make the better team play his game.",
+  "He kept pulling first round upsets out of low seeds. With us it was Utah in 1989 and San Antonio in 1991 as a seventh seed, then Dallas in 2007 as the first eight seed ever to win a best of seven series. That made him the only head coach ever to win three playoff series as a seventh or eighth seed.",
+  "And when it came to the call that mattered most for the next 15 years, he made it: Stephen Curry, seventh pick, 2009, over the skeptics."
+ ],
+ "clutch_moments": [
+  {
+   "date": "1989",
+   "headline": "A 23 game turnaround",
+   "text": "In his first season the Warriors went 43 and 39, then won a playoff series at Utah as the seventh seed.",
+   "video_id": ""
+  },
+  {
+   "date": "1991",
+   "headline": "Run TMC beats the Spurs",
+   "text": "With Mullin, Richmond and Hardaway averaging a combined 72.5 points, the seventh seeded Warriors upset David Robinson and San Antonio.",
+   "video_id": ""
+  },
+  {
+   "date": "1992",
+   "headline": "Fifty five wins",
+   "text": "The Warriors won 55 games and Nelson was named NBA Coach of the Year for the third time.",
+   "video_id": ""
+  },
+  {
+   "date": "2007",
+   "headline": "We Believe",
+   "text": "Our eight seed beat his old team, the 67 and 15 Mavericks, in six games. In Game 6 at Oracle an 18 to 0 third quarter run, sparked by 13 straight Stephen Jackson points, finished them off.",
+   "video_id": "TXjWMkb5sy4"
+  },
+  {
+   "date": "2009",
+   "headline": "The Steph pick",
+   "text": "Nelson pushed the Warriors to draft Stephen Curry seventh overall, despite the skeptics.",
+   "video_id": ""
+  },
+  {
+   "date": "2009-02-21",
+   "headline": "1,300 wins",
+   "text": "Nelson won his 1,300th game, joining Lenny Wilkens as the only coach to reach that mark.",
+   "video_id": ""
+  },
+  {
+   "date": "2010-04-07",
+   "headline": "The winningest coach ever",
+   "text": "Against Minnesota, Nelson won his 1,333rd game and passed Wilkens for the most wins in NBA history. Curry, his rookie that season, said he would never forget that night.",
+   "video_id": ""
+  }
+ ],
+ "quotes": [
+  {
+   "text": "The league really hadn’t seen an offense like the one we were running, and the results were undeniable,",
+   "speaker": "Don Nelson",
+   "role": "Warriors head coach",
+   "context": "writing in The Players’ Tribune in 2016",
+   "source_url": "https://www.ktvu.com/news/don-nelson-second-winningest-nba-coach-dies-86"
+  },
+  {
+   "text": "I'd never make that trade again,",
+   "speaker": "Don Nelson",
+   "role": "Warriors head coach",
+   "context": "on breaking up Run TMC in 1991",
+   "source_url": "https://en.wikipedia.org/wiki/Run_TMC"
+  },
+  {
+   "text": "Don Nelson was a true innovator whose influence on the game of basketball is still felt today,",
+   "speaker": "Steve Kerr",
+   "role": "Warriors head coach",
+   "context": "after Nelson died in 2026",
+   "source_url": "https://www.ktvu.com/news/don-nelson-second-winningest-nba-coach-dies-86"
+  },
+  {
+   "text": "So much of what is now commonplace in the modern NBA can be traced back to the way Nellie approached the game.",
+   "speaker": "Steve Kerr",
+   "role": "Warriors head coach",
+   "context": "after Nelson died in 2026",
+   "source_url": "https://www.ktvu.com/news/don-nelson-second-winningest-nba-coach-dies-86"
+  },
+  {
+   "text": "One of the big reasons I was drafted by the Warriors was because of Don Nelson. The story is he never liked rookies, but from Day 1 he challenged me and gave me an opportunity to be my best self on the court,",
+   "speaker": "Stephen Curry",
+   "role": "Warriors guard",
+   "context": "in a statement after Nelson died",
+   "source_url": "https://www.ktvu.com/news/don-nelson-second-winningest-nba-coach-dies-86"
+  },
+  {
+   "text": "He had an immeasurable impact on the sport and will go down as one of the greatest minds in the history of the game.",
+   "speaker": "Stephen Curry",
+   "role": "Warriors guard",
+   "context": "in a statement after Nelson died",
+   "source_url": "https://www.ktvu.com/news/don-nelson-second-winningest-nba-coach-dies-86"
+  }
+ ],
+ "videos": [
+  {
+   "id": "974uVrFdoAQ",
+   "title": "Don Nelson's Basketball Hall of Fame Enshrinement Speech",
+   "channel": "OfficialHoophall",
+   "oembed_ok": true
+  },
+  {
+   "id": "apqcuOGY6ss",
+   "title": "The NBA Legend Who Created \"Nelly Ball\" | Warriors Way",
+   "channel": "Golden State Warriors",
+   "oembed_ok": true
+  },
+  {
+   "id": "TXjWMkb5sy4",
+   "title": "Former Warriors Coach Don Nelson Reminisces About We Believe Team",
+   "channel": "NBC Sports Bay Area & California",
+   "oembed_ok": true
+  },
+  {
+   "id": "xetIHTnrzbA",
+   "title": "Jason Richardson, Stephen Jackson and Don Nelson Remember We Believe Era",
+   "channel": "NBC Sports Bay Area & California",
+   "oembed_ok": true
+  }
+ ],
+ "stats": {
+  "group": "coaching",
+  "label": "coaching record",
+  "note": "Regular season record by season, with division finish. Warriors only, 11 seasons: 422 and 443 (.488), 14 and 21 in the playoffs. 1994/95 Warriors record covers his 45 games before resigning.",
+  "source_url": "https://www.basketball-reference.com/coaches/nelsodo01c.html",
+  "bay_teams": [
+   "GS"
+  ],
+  "columns": [
+   "Year",
+   "Team",
+   "W",
+   "L",
+   "Pct",
+   "Finish",
+   "Postseason"
+  ],
+  "rows": [
+   [
+    "1976/77",
+    "MIL",
+    "27",
+    "37",
+    ".422",
+    "6th in division",
+    ""
+   ],
+   [
+    "1977/78",
+    "MIL",
+    "44",
+    "38",
+    ".537",
+    "2nd in division",
+    "5 and 4 in the playoffs"
+   ],
+   [
+    "1978/79",
+    "MIL",
+    "38",
+    "44",
+    ".463",
+    "3rd in division",
+    ""
+   ],
+   [
+    "1979/80",
+    "MIL",
+    "49",
+    "33",
+    ".598",
+    "1st in division",
+    "3 and 4 in the playoffs"
+   ],
+   [
+    "1980/81",
+    "MIL",
+    "60",
+    "22",
+    ".732",
+    "1st in division",
+    "3 and 4 in the playoffs"
+   ],
+   [
+    "1981/82",
+    "MIL",
+    "55",
+    "27",
+    ".671",
+    "1st in division",
+    "2 and 4 in the playoffs"
+   ],
+   [
+    "1982/83",
+    "MIL",
+    "51",
+    "31",
+    ".622",
+    "1st in division",
+    "5 and 4 in the playoffs"
+   ],
+   [
+    "1983/84",
+    "MIL",
+    "50",
+    "32",
+    ".610",
+    "1st in division",
+    "8 and 8 in the playoffs"
+   ],
+   [
+    "1984/85",
+    "MIL",
+    "59",
+    "23",
+    ".720",
+    "1st in division",
+    "3 and 5 in the playoffs"
+   ],
+   [
+    "1985/86",
+    "MIL",
+    "57",
+    "25",
+    ".695",
+    "1st in division",
+    "7 and 7 in the playoffs"
+   ],
+   [
+    "1986/87",
+    "MIL",
+    "50",
+    "32",
+    ".610",
+    "3rd in division",
+    "6 and 6 in the playoffs"
+   ],
+   [
+    "1988/89",
+    "GS",
+    "43",
+    "39",
+    ".524",
+    "4th in division",
+    "Upset Utah as a 7 seed, 4 and 4 in the playoffs"
+   ],
+   [
+    "1989/90",
+    "GS",
+    "37",
+    "45",
+    ".451",
+    "5th in division",
+    ""
+   ],
+   [
+    "1990/91",
+    "GS",
+    "44",
+    "38",
+    ".537",
+    "4th in division",
+    "Upset San Antonio as a 7 seed, 4 and 5 in the playoffs"
+   ],
+   [
+    "1991/92",
+    "GS",
+    "55",
+    "27",
+    ".671",
+    "2nd in division",
+    "1 and 3 in the playoffs"
+   ],
+   [
+    "1992/93",
+    "GS",
+    "34",
+    "48",
+    ".415",
+    "6th in division",
+    ""
+   ],
+   [
+    "1993/94",
+    "GS",
+    "50",
+    "32",
+    ".610",
+    "3rd in division",
+    "0 and 3 in the playoffs"
+   ],
+   [
+    "1994/95",
+    "GS",
+    "14",
+    "31",
+    ".311",
+    "6th in division",
+    ""
+   ],
+   [
+    "1995/96",
+    "NYK",
+    "34",
+    "25",
+    ".576",
+    "2nd in division",
+    ""
+   ],
+   [
+    "1997/98",
+    "DAL",
+    "16",
+    "50",
+    ".242",
+    "5th in division",
+    ""
+   ],
+   [
+    "1998/99",
+    "DAL",
+    "19",
+    "31",
+    ".380",
+    "5th in division",
+    ""
+   ],
+   [
+    "1999/00",
+    "DAL",
+    "40",
+    "42",
+    ".488",
+    "4th in division",
+    ""
+   ],
+   [
+    "2000/01",
+    "DAL",
+    "53",
+    "29",
+    ".646",
+    "3rd in division",
+    "4 and 6 in the playoffs"
+   ],
+   [
+    "2001/02",
+    "DAL",
+    "57",
+    "25",
+    ".695",
+    "2nd in division",
+    "4 and 4 in the playoffs"
+   ],
+   [
+    "2002/03",
+    "DAL",
+    "60",
+    "22",
+    ".732",
+    "2nd in division",
+    "10 and 10 in the playoffs"
+   ],
+   [
+    "2003/04",
+    "DAL",
+    "52",
+    "30",
+    ".634",
+    "3rd in division",
+    "1 and 4 in the playoffs"
+   ],
+   [
+    "2004/05",
+    "DAL",
+    "42",
+    "22",
+    ".656",
+    "2nd in division",
+    ""
+   ],
+   [
+    "2006/07",
+    "GS",
+    "42",
+    "40",
+    ".512",
+    "3rd in division",
+    "Upset 67 and 15 Dallas as an 8 seed, 5 and 6 in the playoffs"
+   ],
+   [
+    "2007/08",
+    "GS",
+    "48",
+    "34",
+    ".585",
+    "3rd in division",
+    ""
+   ],
+   [
+    "2008/09",
+    "GS",
+    "29",
+    "53",
+    ".354",
+    "3rd in division",
+    ""
+   ],
+   [
+    "2009/10",
+    "GS",
+    "26",
+    "56",
+    ".317",
+    "4th in division",
+    ""
+   ]
+  ],
+  "career": [
+   "Career",
+   "",
+   "1,335",
+   "1,063",
+   ".557",
+   "31 seasons",
+   "75 and 91 in the playoffs"
+  ]
+ },
+ "honors": [
+  "Naismith Memorial Basketball Hall of Fame (2012)",
+  "3x NBA Coach of the Year (1983, 1985, 1992)",
+  "1,335 career coaching wins, the NBA record from 2010 to 2022",
+  "5x NBA champion as a player with the Boston Celtics",
+  "Number 19 retired by the Boston Celtics (1978)",
+  "Coached Team USA to gold at the 1994 FIBA World Championship",
+  "One of two coaches with 250 or more wins with three franchises"
+ ],
+ "our_take": [
+  "Nellie was the most Warriors coach there ever was. Weird, brilliant, stubborn, fun. He never won us a title, but he gave us two eras we still talk about like family stories, Run TMC and We Believe, and he handed us the kid who would win four.",
+  "If you were at Oracle in the spring of 2007, you know. Twelve years of nothing, then an eight seed with Baron Davis and Stephen Jackson and a coach who had been fired by Dallas, and we ran the best team in basketball out of the building. That was his team, and it was ours.",
+  "He made mistakes and owned them. He said he would never make the Richmond trade again. He made peace with Chris Webber. And then, almost on the way out, he looked at a skinny guard from Davidson and told the front office to take him.",
+  "Steve Kerr said so much of the modern game traces back to Nellie. We just watched it happen first, in Oakland, before anybody else believed it. Welcome home, coach."
+ ],
+ "related_articles": [
+  "articles/don-nelson-dies-86-warriors-nellie-ball-run-tmc-curry.html",
+  "articles/warriors-championship-history.html",
+  "articles/bay-area-sports-history.html"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Don_Nelson",
+  "https://www.basketball-reference.com/coaches/nelsodo01c.html",
+  "https://en.wikipedia.org/wiki/Run_TMC",
+  "https://en.wikipedia.org/wiki/2007_NBA_playoffs",
+  "https://sfstandard.com/2026/08/09/don-nelson-warriors-steve-kerr-steph-curry/",
+  "https://www.ktvu.com/news/don-nelson-second-winningest-nba-coach-dies-86",
+  "https://www.nba.com/warriors/news/fast-facts-run-tmc-20220808",
+  "https://commons.wikimedia.org/wiki/File:Don_Nelson_at_Suns_at_Warriors_3-15-09_1.jpg"
+ ],
+ "verified_on": "2026-11-30"
+}

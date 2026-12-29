@@ -1,0 +1,500 @@
+{
+ "slug": "guy-rodgers",
+ "name": "Guy Rodgers",
+ "nickname": "",
+ "display_name": "Guy Rodgers",
+ "team": "San Francisco Warriors",
+ "team_key": "gs",
+ "position": "Point Guard",
+ "bay_years": "1962 to 1966",
+ "numbers": "5, 25",
+ "inducted": "2026-11-30",
+ "sort": 81,
+ "dek": "The magician who fed Wilt, led the NBA in assists for our first San Francisco team and once handed out 28 in a single night.",
+ "meta_description": "Guy Rodgers, Warriors point guard 1958 to 1966: 28 assists in a game, 4x All Star, set up Wilt Chamberlain, Hall of Fame 2014. Stats and quotes.",
+ "tiles": [
+  {
+   "value": "28",
+   "label": "Assists vs the Hawks, March 14, 1963, tying the NBA record"
+  },
+  {
+   "value": "10.4",
+   "label": "Assists per game in 1962/63, best in the NBA"
+  },
+  {
+   "value": "2,792",
+   "label": "Assists as a San Francisco Warrior"
+  },
+  {
+   "value": "6,917",
+   "label": "Career NBA assists"
+  }
+ ],
+ "photo": {
+  "file": "assets/img/players/hof/guy-rodgers.jpg",
+  "alt": "Guy Rodgers in his Temple University number 5 uniform, 1958",
+  "caption": "Guy Rodgers at Temple in 1958, the year the Warriors drafted him.",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:Guy_Rodgers.jpg",
+  "author": "Carl Van Vechten",
+  "license": "Public domain",
+  "in_uniform": false,
+  "smiling": false
+ },
+ "bio": [
+  "Every great scorer needs somebody to get him the ball, and for our first San Francisco Warriors, that somebody was Guy Rodgers. He was the point guard who ran the show for Wilt Chamberlain and Nate Thurmond, and he did it with a flair nobody in the league could match.",
+  "Guy was born in Philadelphia on September 1, 1935, and became a star at Temple, where he was a consensus first team All American in 1958, won the Geasey Trophy three times and had his number 5 retired. The Philadelphia Warriors made him their territorial pick in 1958, so he stayed home and started his pro career with the franchise that would become ours.",
+  "On March 2, 1962, the night Wilt scored 100 points in Hershey, Guy was the one setting him up. He handed out 20 assists that night. When the team moved to San Francisco, Guy came west with it.",
+  "Our first season out here, 1962/63, was his masterpiece. He averaged 13.9 points and a league leading 10.4 assists. On October 26, 1962, in only the second game in San Francisco history, he put up 23 points, 20 rebounds and 17 assists in an overtime win over Detroit, a guard grabbing 20 boards next to Wilt.",
+  "Then came March 14, 1963, against the St. Louis Hawks. Guy handed out 28 assists, the best night of his career and a tie for the NBA record set by Bob Cousy. We lost the game 114 to 109, but nobody who saw it forgot the passing.",
+  "In 1963/64 he helped run the Warriors all the way to the NBA Finals. In the seven game West Finals win over St. Louis he averaged 13.3 points and 8.3 assists, and against Boston in the Finals he put up 10.8 points and 6.4 assists a game.",
+  "With Wilt gone, Guy became more of a scorer too. In 1965/66 he averaged 18.6 points and 10.7 assists, and that November he went for 47 points against the Lakers and 46 against the Knicks four nights later. He made the All Star team in 1963, 1964 and 1966 as one of ours.",
+  "On September 7, 1966, the Warriors traded him to the Chicago Bulls for Jim King, Jeff Mullins and cash. Guy went right on dishing, leading the NBA again with 908 assists and 11.2 a game in 1966/67 and making his fourth All Star team. He finished up with Cincinnati and Milwaukee.",
+  "He retired with 6,917 career assists. In San Francisco alone he played 316 games, scored 4,591 points and handed out 2,792 assists. Guy died on February 19, 2001, at 65, and the Naismith Hall of Fame finally brought him in on August 8, 2014, with Earl Monroe presenting him."
+ ],
+ "our_take": [
+  "Guy Rodgers is the Warrior people forget, and that is a shame, because without him the early San Francisco teams do not work. Wilt got the points, but somebody had to get Wilt the ball, and night after night it was Guy.",
+  "We love that he did it with style. The Hall of Fame describes him as handling the ball like the leather was part of him, and that is exactly how the old timers talk about him.",
+  "Twenty eight assists in one game, the NBA assists title in our very first season here, and running the point for the first Bay Area team to reach the Finals. Those are not small things. Those are the foundations of everything that came after.",
+  "It took until 2014 for the Hall of Fame to call his name, 13 years after he was gone. We are glad they finally did, and we are proud to put him in ours."
+ ],
+ "why_clutch": [
+  "Guy's clutch was making everyone around him better when the team needed it most. On Wilt's 100 point night, he handed out 20 assists.",
+  "In our first season in San Francisco he led the entire league in assists, and his 28 assist night tied the NBA record.",
+  "When the 1964 West Finals went seven games, Guy averaged 13.3 points and 8.3 assists and helped put San Francisco in its first NBA Finals."
+ ],
+ "clutch_moments": [
+  {
+   "date": "1962-03-02",
+   "headline": "20 assists on the 100 point night",
+   "text": "Guy handed out 20 assists as Wilt scored 100 points against the Knicks in Hershey.",
+   "video_id": ""
+  },
+  {
+   "date": "1962-10-26",
+   "headline": "23, 20 and 17 in overtime",
+   "text": "In the second game in San Francisco history, Guy had 23 points, 20 rebounds and 17 assists in a 132 to 131 overtime win over Detroit.",
+   "video_id": ""
+  },
+  {
+   "date": "1963-03-14",
+   "headline": "28 assists, tying the NBA record",
+   "text": "Against the St. Louis Hawks, Guy handed out 28 assists to tie Bob Cousy's NBA record.",
+   "video_id": ""
+  },
+  {
+   "date": "1964-04-16",
+   "headline": "West champions",
+   "text": "The Warriors beat St. Louis in Game 7 to reach the NBA Finals, with Guy averaging 13.3 points and 8.3 assists in the series.",
+   "video_id": ""
+  },
+  {
+   "date": "1965-11-19",
+   "headline": "47 points against the Lakers",
+   "text": "Guy poured in 47 points against Los Angeles.",
+   "video_id": ""
+  },
+  {
+   "date": "1965-11-23",
+   "headline": "46 more against the Knicks",
+   "text": "Four nights later, Guy scored 46 points against New York.",
+   "video_id": ""
+  }
+ ],
+ "quotes": [
+  {
+   "text": "handled the basketball like the leather was part of him.",
+   "speaker": "Naismith Basketball Hall of Fame",
+   "role": "Hall of Fame biography",
+   "context": "on his ball handling",
+   "source_url": "https://www.hoophall.com/hall-of-famers/guy-rodgers/"
+  },
+  {
+   "text": "I don't know if Guy was the best point guard or playmaker, but I don't know who was any better",
+   "speaker": "Al Attles",
+   "role": "Warriors teammate",
+   "context": "on his backcourt partner",
+   "source_url": "https://en.wikipedia.org/wiki/Guy_Rodgers"
+  },
+  {
+   "text": "was the best ball-handler I ever saw",
+   "speaker": "Wilt Chamberlain",
+   "role": "Warriors teammate",
+   "context": "on Guy Rodgers",
+   "source_url": "https://en.wikipedia.org/wiki/Guy_Rodgers"
+  },
+  {
+   "text": "was a great player, maybe better than Cousy. He never got his proper due",
+   "speaker": "Chet Walker",
+   "role": "Hall of Fame forward",
+   "context": "on Guy Rodgers",
+   "source_url": "https://en.wikipedia.org/wiki/Guy_Rodgers"
+  },
+  {
+   "text": "Without question Guy Rodgers was the best passer I ever played with or against. Pete Maravich was close, but Guy was better. He made every play exciting",
+   "speaker": "Jon McGlocklin",
+   "role": "Bucks teammate",
+   "context": "on Guy's passing",
+   "source_url": "https://en.wikipedia.org/wiki/Guy_Rodgers"
+  }
+ ],
+ "videos": [
+  {
+   "id": "L1ofBcgfqSE",
+   "title": "Guy Rodgers' Basketball Hall of Fame Enshrinement Speech",
+   "channel": "OfficialHoophall",
+   "oembed_ok": true
+  },
+  {
+   "id": "TmZuxGdhKx0",
+   "title": "Guy Rodgers Career Retrospective",
+   "channel": "NBA",
+   "oembed_ok": true
+  },
+  {
+   "id": "RnUgD4JmFRE",
+   "title": "Guy Rodgers Career Highlights",
+   "channel": "NBA",
+   "oembed_ok": true
+  }
+ ],
+ "stats": {
+  "group": "basketball",
+  "label": "regular season, per game",
+  "note": "Per game averages except G. Steals and blocks were not counted in his era. PHW is the Philadelphia Warriors, the same franchise before the move west. San Francisco only: 316 games, 4,591 points, 2,792 assists.",
+  "source_url": "https://www.basketball-reference.com/players/r/rodgegu01.html",
+  "bay_teams": [
+   "SFW"
+  ],
+  "columns": [
+   "Year",
+   "Team",
+   "G",
+   "MP",
+   "PTS",
+   "REB",
+   "AST",
+   "STL",
+   "BLK",
+   "FG%",
+   "FT%"
+  ],
+  "rows": [
+   [
+    "1958/59",
+    "PHW",
+    "45",
+    "34.8",
+    "10.7",
+    "6.2",
+    "5.8",
+    "",
+    "",
+    ".394",
+    ".545"
+   ],
+   [
+    "1959/60",
+    "PHW",
+    "68",
+    "36.5",
+    "11.6",
+    "5.8",
+    "7.1",
+    "",
+    "",
+    ".389",
+    ".613"
+   ],
+   [
+    "1960/61",
+    "PHW",
+    "78",
+    "37.2",
+    "12.8",
+    "6.5",
+    "8.7",
+    "",
+    "",
+    ".386",
+    ".687"
+   ],
+   [
+    "1961/62",
+    "PHW",
+    "80",
+    "33.1",
+    "8.2",
+    "4.4",
+    "8.0",
+    "",
+    "",
+    ".356",
+    ".665"
+   ],
+   [
+    "1962/63",
+    "SFW",
+    "79",
+    "41.1",
+    "13.9",
+    "5.0",
+    "10.4",
+    "",
+    "",
+    ".387",
+    ".727"
+   ],
+   [
+    "1963/64",
+    "SFW",
+    "79",
+    "34.1",
+    "11.0",
+    "4.2",
+    "7.0",
+    "",
+    "",
+    ".365",
+    ".707"
+   ],
+   [
+    "1964/65",
+    "SFW",
+    "79",
+    "34.2",
+    "14.6",
+    "4.1",
+    "7.2",
+    "",
+    "",
+    ".380",
+    ".686"
+   ],
+   [
+    "1965/66",
+    "SFW",
+    "79",
+    "36.7",
+    "18.6",
+    "5.3",
+    "10.7",
+    "",
+    "",
+    ".373",
+    ".727"
+   ],
+   [
+    "1966/67",
+    "CHI",
+    "81",
+    "37.8",
+    "18.0",
+    "4.3",
+    "11.2",
+    "",
+    "",
+    ".391",
+    ".806"
+   ],
+   [
+    "1967/68",
+    "CHI",
+    "4",
+    "32.3",
+    "10.3",
+    "3.5",
+    "7.0",
+    "",
+    "",
+    ".296",
+    ".818"
+   ],
+   [
+    "1967/68",
+    "CIN",
+    "75",
+    "18.9",
+    "4.8",
+    "1.8",
+    "4.7",
+    "",
+    "",
+    ".355",
+    ".803"
+   ],
+   [
+    "1968/69",
+    "MIL",
+    "81",
+    "26.6",
+    "10.3",
+    "2.8",
+    "6.9",
+    "",
+    "",
+    ".377",
+    ".793"
+   ],
+   [
+    "1969/70",
+    "MIL",
+    "64",
+    "11.7",
+    "3.2",
+    "1.2",
+    "3.3",
+    "",
+    "",
+    ".356",
+    ".744"
+   ]
+  ],
+  "career": [
+   "Career",
+   "",
+   "892",
+   "32.1",
+   "11.7",
+   "4.3",
+   "7.8",
+   "",
+   "",
+   ".378",
+   ".721"
+  ],
+  "extra_tables": [
+   {
+    "title": "Playoffs, per game",
+    "columns": [
+     "Year",
+     "Team",
+     "G",
+     "MP",
+     "PTS",
+     "REB",
+     "AST",
+     "STL",
+     "BLK",
+     "FG%",
+     "FT%"
+    ],
+    "rows": [
+     [
+      "1959/60",
+      "PHW",
+      "9",
+      "41.1",
+      "13.1",
+      "8.6",
+      "6.0",
+      "",
+      "",
+      ".360",
+      ".556"
+     ],
+     [
+      "1960/61",
+      "PHW",
+      "3",
+      "40.3",
+      "17.7",
+      "7.0",
+      "5.0",
+      "",
+      "",
+      ".368",
+      ".550"
+     ],
+     [
+      "1961/62",
+      "PHW",
+      "12",
+      "40.2",
+      "11.6",
+      "5.9",
+      "7.3",
+      "",
+      "",
+      ".359",
+      ".636"
+     ],
+     [
+      "1963/64",
+      "SFW",
+      "12",
+      "34.9",
+      "12.3",
+      "4.8",
+      "7.5",
+      "",
+      "",
+      ".329",
+      ".702"
+     ],
+     [
+      "1966/67",
+      "CHI",
+      "3",
+      "32.3",
+      "11.3",
+      "2.0",
+      "6.0",
+      "",
+      "",
+      ".375",
+      ".800"
+     ],
+     [
+      "1969/70",
+      "MIL",
+      "7",
+      "9.7",
+      "2.4",
+      "0.6",
+      "3.0",
+      "",
+      "",
+      ".286",
+      ".750"
+     ]
+    ],
+    "career": [
+     "Career",
+     "",
+     "46",
+     "33.8",
+     "11.0",
+     "5.2",
+     "6.2",
+     "",
+     "",
+     ".350",
+     ".640"
+    ]
+   }
+  ]
+ },
+ "honors": [
+  "Naismith Basketball Hall of Fame (2014)",
+  "4x NBA All Star (1963, 1964, 1966, 1967)",
+  "2x NBA assists leader (1963, 1967)",
+  "Consensus first team All American at Temple (1958)",
+  "3x Geasey Trophy winner at Temple",
+  "Number 5 retired by Temple"
+ ],
+ "related_articles": [],
+ "sources": [
+  "https://www.basketball-reference.com/players/r/rodgegu01.html",
+  "https://www.basketball-reference.com/players/r/rodgegu01/gamelog/1963/",
+  "https://www.basketball-reference.com/players/r/rodgegu01/gamelog/1966/",
+  "https://www.basketball-reference.com/boxscores/196210260SFW.html",
+  "https://www.basketball-reference.com/playoffs/1964-nba-western-division-finals-hawks-vs-warriors.html",
+  "https://www.basketball-reference.com/playoffs/1964-nba-finals-warriors-vs-celtics.html",
+  "https://en.wikipedia.org/wiki/Guy_Rodgers",
+  "https://en.wikipedia.org/wiki/Golden_State_Warriors",
+  "https://www.hoophall.com/hall-of-famers/guy-rodgers/",
+  "https://www.nba.com/news/history-nba-legend-wilt-chamberlain",
+  "https://commons.wikimedia.org/wiki/File:Guy_Rodgers.jpg"
+ ],
+ "verified_on": "2026-11-30"
+}

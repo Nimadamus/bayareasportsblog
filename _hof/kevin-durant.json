@@ -1,0 +1,251 @@
+{
+ "slug": "kevin-durant",
+ "name": "Kevin Durant",
+ "nickname": "KD",
+ "team": "Golden State Warriors",
+ "team_key": "gs",
+ "position": "Forward",
+ "bay_years": "2016 to 2019",
+ "numbers": "35",
+ "inducted": "2026-12-29",
+ "sort": 81,
+ "dek": "Three Finals in three years, two championships, two Finals MVPs, and two cold blooded Game 3 daggers in Cleveland that made Golden State untouchable.",
+ "meta_description": "Kevin Durant, Golden State Warriors forward 2016 to 2019: two NBA titles, two Finals MVPs, 35.2 PPG in the 2017 Finals. Stats, video and quotes.",
+ "tiles": [
+  {
+   "value": "2x",
+   "label": "NBA Champion and NBA Finals MVP (2017, 2018)"
+  },
+  {
+   "value": "35.2",
+   "label": "Points per game in the 2017 NBA Finals (.556 FG%)"
+  },
+  {
+   "value": "29.6",
+   "label": "Playoff points per game across 48 games as a Warrior"
+  },
+  {
+   "value": "25.8",
+   "label": "Regular season points per game in Golden State (.524 FG%)"
+  }
+ ],
+ "photo": {
+  "file": "assets/img/players/hof/kevin-durant.jpg",
+  "alt": "Kevin Durant in a Golden State Warriors number 35 jersey during a game",
+  "caption": "Kevin Durant wearing number 35 for the Golden State Warriors.",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:Golden_State_Warriors_Small_Forward_Kevin_Durant_(cropped).jpg",
+  "author": "Cyrus Saatsaz",
+  "license": "CC BY-SA 4.0",
+  "in_uniform": true,
+  "smiling": false
+ },
+ "gallery": [
+  {
+   "file": "assets/img/players/hof/gallery/kevin-durant-1.jpg",
+   "w": 653,
+   "h": 1000,
+   "alt": "Kevin Durant dribbling in a blue Golden State Warriors uniform against Washington in January 2019",
+   "caption": "Durant bringing the ball up against Washington in January 2019.",
+   "pos": "center 20%",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Kevin_Durant_(Wizards_v._Warriors,_1-24-2019)_(cropped).jpg",
+   "author": "All-Pro Reels",
+   "license": "CC BY-SA 2.0"
+  }
+ ],
+ "bio": [
+  "Kevin Durant grew up outside Washington, D.C., dominated college basketball as a freshman National Player of the Year at Texas, went second overall in the 2007 NBA Draft, and spent nine seasons piling up scoring titles and an MVP in Seattle and Oklahoma City. Then came July 4, 2016.",
+  "When Durant published My Next Chapter and chose the Golden State Warriors, the entire NBA lost its mind. For Bay Area fans who were still sick over blowing a 3 to 1 Finals lead two weeks earlier, adding a seven foot assassin to Stephen Curry, Klay Thompson and Draymond Green felt like waking up from a nightmare.",
+  "The 2016-17 Warriors turned into the most overwhelming basketball team most of us have ever seen. Durant shot 53.7 percent from the floor, became an elite rim protector on defense, and then went nuclear in the postseason as Golden State roared to a 16 and 1 playoff record.",
+  "In Game 3 of the 2017 Finals in Cleveland, with Oracle watching nervously from across the country, Durant walked into a transition pull up three straight in LeBron James's face with 45 seconds left to flip the game and break the series. He averaged 35.2 points on 55.6 percent shooting, dropped 39 in the Game 5 clincher at Oracle, and won his first ring and Finals MVP.",
+  "A year later he ran it right back. In Game 3 of the 2018 Finals in Cleveland, on a night when Steph and Klay couldn't buy a bucket, Durant dropped 43 points, 13 rebounds and seven assists, and buried another cold blooded deep three from almost the exact same left wing spot. Two nights later he posted a triple double (20 points, 12 rebounds, 10 assists) to finish the sweep and claim his second straight Finals MVP.",
+  "His third season ended in heartbreak that still earns respect around here. After erupting for 50 points to eliminate the Clippers in Game 6 of the first round, he strained his calf against Houston, then risked everything to suit up for Game 5 of the 2019 Finals in Toronto. He hit his first three threes in 12 electric minutes before tearing his right Achilles.",
+  "He moved on to Brooklyn, Phoenix and Houston after 2019, and Warriors ownership immediately pledged that no Golden State player would ever wear number 35 again. Three years wasn't a lifetime, and it didn't need to be. Those three seasons produced the peak of Bay Area basketball."
+ ],
+ "our_take": [
+  "People outside the Bay still try to diminish those two rings, and I honestly laugh every time they do it. You think those banners hanging in Chase Center have asterisks sewn into the fabric? Because I've stared at them plenty, and they look just fine to me.",
+  "Both Game 3 daggers in Cleveland are burned into my brain forever. In 2017 it was pure shock and awe, pulling up right in LeBron's face like it was a shootaround. In 2018, with Steph and Klay freezing cold in a hostile building, KD simply put the entire team on his back for 43 points and closed the door.",
+  "And I'll never forget Game 5 in Toronto. He knew he wasn't right. He came out anyway, knocked down three straight threes to keep our season breathing, and blew out his Achilles trying to give Oakland one last championship before leaving Oracle. Number 35 belongs in the rafters."
+ ],
+ "why_clutch": [
+  "Across 48 playoff games in a Warriors uniform, Durant averaged 29.6 points on 51.4 percent shooting and 89.9 percent from the line. When half court offense bogged down in June, Steve Kerr handed him the ball and watched seven feet of unblockable jump shot bail everybody out.",
+  "In the 2017 and 2018 NBA Finals combined, he averaged 32.3 points, 9.3 rebounds and 6.3 assists while shooting over 54 percent from the floor and drilling back to back Game 3 daggers on the road in Cleveland.",
+  "Even with his season on the brink against the Clippers in 2019, he poured in 38 points in the first half and 50 for the night to close out Game 6 in Los Angeles."
+ ],
+ "clutch_moments": [
+  {
+   "date": "2016-07-04",
+   "headline": "My Next Chapter changes NBA history",
+   "text": "Durant announced on the Fourth of July that he was signing with the Golden State Warriors, creating the Hamptons Five lineup and three straight Finals runs.",
+   "video_id": ""
+  },
+  {
+   "date": "2017-06-07",
+   "headline": "The pull up three over LeBron in Game 3",
+   "text": "Trailing in the final minute in Cleveland, Durant walked into a transition three right over LeBron James with 45.3 seconds left to cap an 11 to 0 run in a 118 to 113 Finals win.",
+   "video_id": "3v7A-o0XMn0"
+  },
+  {
+   "date": "2017-06-12",
+   "headline": "39 points to clinch his first ring at Oracle",
+   "text": "Durant poured in 39 points on 14 of 20 shooting as the Warriors beat Cleveland 129 to 120 in Game 5 to finish a 16 and 1 postseason and win Finals MVP.",
+   "video_id": ""
+  },
+  {
+   "date": "2018-06-06",
+   "headline": "43 points and the encore dagger in Cleveland",
+   "text": "With Curry and Thompson cold in Game 3, Durant erupted for 43 points, 13 rebounds and seven assists and sank another deep left wing dagger in a 110 to 102 win.",
+   "video_id": "I9YdZvJ4s2Y"
+  },
+  {
+   "date": "2018-06-08",
+   "headline": "Finals clinching triple double for MVP number two",
+   "text": "Durant posted 20 points, 12 rebounds, 10 assists and three blocks in a 108 to 85 Game 4 sweep of Cleveland to claim back to back Finals MVP honors.",
+   "video_id": ""
+  },
+  {
+   "date": "2019-04-26",
+   "headline": "50 points to eliminate the Clippers in Game 6",
+   "text": "Days after reminding reporters 'I'm Kevin Durant, you know who I am,' KD poured in 38 first half points and 50 overall in a 129 to 110 road closeout win in Los Angeles.",
+   "video_id": "RPBwNfj1wJ8"
+  }
+ ],
+ "quotes": [
+  {
+   "text": "We did it. I told you when I was 8 years old... we did it.",
+   "speaker": "Kevin Durant",
+   "role": "Warriors forward",
+   "context": "To his mother Wanda on the Oracle Arena court after winning Game 5 of the 2017 NBA Finals",
+   "source_url": "https://www.washingtonpost.com/"
+  },
+  {
+   "text": "I couldn't sleep for two days. I was anxious. I was jittery. I just wanted to put it all out there. We battled. But we did it. We're champions. And we're celebrating on our home court.",
+   "speaker": "Kevin Durant",
+   "role": "Warriors forward",
+   "context": "After winning the 2017 NBA Finals, June 12, 2017",
+   "source_url": "https://www.latimes.com/"
+  },
+  {
+   "text": "The game's easy for Kevin... I don't think there's ever been anybody as skilled at his size in the history of the league so he just does whatever he wants.",
+   "speaker": "Steve Kerr",
+   "role": "Warriors head coach",
+   "context": "On Durant's unstoppable scoring touch",
+   "source_url": "https://www.newsweek.com/"
+  },
+  {
+   "text": "As long as I am Co-Chairman of this team, no player will ever wear #35 for the Warriors again.",
+   "speaker": "Joe Lacob",
+   "role": "Warriors co-chairman and CEO",
+   "context": "Official team statement upon Durant's departure, July 1, 2019",
+   "source_url": "https://www.cbsnews.com/"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jvuuK82j4HU",
+   "title": "Best of Kevin Durant with the Golden State Warriors",
+   "channel": "NBA",
+   "oembed_ok": true
+  },
+  {
+   "id": "3v7A-o0XMn0",
+   "title": "Final 3:29 Wild Ending: Warriors vs Cavaliers 2017 NBA Finals Game 3",
+   "channel": "NBA",
+   "oembed_ok": true
+  },
+  {
+   "id": "I9YdZvJ4s2Y",
+   "title": "Kevin Durant's Best Plays From the 2018 NBA Finals",
+   "channel": "NBA",
+   "oembed_ok": true
+  },
+  {
+   "id": "RPBwNfj1wJ8",
+   "title": "Kevin Durant's 50 Point Performance in Game 6 vs Clippers",
+   "channel": "NBA",
+   "oembed_ok": true
+  }
+ ],
+ "stats": {
+  "group": "regular season",
+  "label": "regular season, per game",
+  "columns": [
+   "Year",
+   "Team",
+   "G",
+   "MPG",
+   "PPG",
+   "RPG",
+   "APG",
+   "FG%",
+   "3P%",
+   "FT%"
+  ],
+  "rows": [
+   ["2007-08", "SEA", "80", "34.6", "20.3", "4.3", "2.4", ".430", ".288", ".873"],
+   ["2008-09", "OKC", "74", "39.0", "25.3", "6.5", "2.8", ".476", ".422", ".863"],
+   ["2009-10", "OKC", "82", "39.5", "30.1", "7.6", "2.8", ".476", ".365", ".900"],
+   ["2010-11", "OKC", "78", "38.9", "27.7", "6.8", "2.7", ".462", ".350", ".880"],
+   ["2011-12", "OKC", "66", "38.6", "28.0", "8.0", "3.5", ".496", ".387", ".860"],
+   ["2012-13", "OKC", "81", "38.5", "28.1", "7.9", "4.6", ".510", ".416", ".905"],
+   ["2013-14", "OKC", "81", "38.5", "32.0", "7.4", "5.5", ".503", ".391", ".873"],
+   ["2014-15", "OKC", "27", "33.8", "25.4", "6.6", "4.1", ".510", ".403", ".854"],
+   ["2015-16", "OKC", "72", "35.8", "28.2", "8.2", "5.0", ".505", ".387", ".898"],
+   ["2016-17", "GSW", "62", "33.4", "25.1", "8.3", "4.8", ".537", ".375", ".875"],
+   ["2017-18", "GSW", "68", "34.2", "26.4", "6.8", "5.4", ".516", ".419", ".889"],
+   ["2018-19", "GSW", "78", "34.6", "26.0", "6.4", "5.9", ".521", ".353", ".885"],
+   ["2020-21", "BRK", "35", "33.1", "26.9", "7.1", "5.6", ".537", ".450", ".882"],
+   ["2021-22", "BRK", "55", "37.2", "29.9", "7.4", "6.4", ".518", ".383", ".910"],
+   ["2022-23", "BRK/PHO", "47", "35.6", "29.1", "6.7", "5.0", ".560", ".404", ".919"],
+   ["2023-24", "PHO", "75", "37.2", "27.1", "6.6", "5.0", ".523", ".413", ".856"],
+   ["2024-25", "PHO", "62", "36.5", "26.6", "6.0", "4.2", ".527", ".430", ".839"],
+   ["2025-26", "HOU", "78", "36.4", "26.0", "5.5", "4.8", ".520", ".413", ".874"]
+  ],
+  "bay_teams": [
+   "GSW"
+  ],
+  "career": [
+   "Career",
+   "",
+   "1201",
+   "36.7",
+   "27.1",
+   "6.9",
+   "4.4",
+   ".503",
+   ".392",
+   ".882"
+  ],
+  "note": "Completed regular seasons through 2025-26. Warriors regular season totals: 208 games, 25.8 PPG, 7.1 RPG, 5.4 APG, .524 FG%.",
+  "source_url": "https://www.basketball-reference.com/players/d/duranke01.html",
+  "extra_tables": [
+   {
+    "title": "Warriors Postseason",
+    "columns": ["Year", "Team", "G", "MPG", "PPG", "RPG", "APG", "FG%", "3P%", "FT%"],
+    "rows": [
+     ["2016-17", "GSW", "15", "35.5", "28.5", "7.9", "4.3", ".556", ".442", ".893"],
+     ["2017-18", "GSW", "21", "38.4", "29.0", "7.8", "4.7", ".487", ".341", ".901"],
+     ["2018-19", "GSW", "12", "36.8", "32.3", "4.9", "4.5", ".514", ".438", ".903"]
+    ],
+    "career": ["GSW Playoffs", "", "48", "37.1", "29.6", "7.1", "4.5", ".514", ".395", ".899"]
+   }
+  ]
+ },
+ "honors": [
+  "2x NBA Champion (2017, 2018 with Golden State)",
+  "2x NBA Finals MVP (2017, 2018)",
+  "NBA Most Valuable Player (2014)",
+  "16x NBA All Star (2017, 2018, 2019 with Golden State)",
+  "12x All NBA selection",
+  "4x NBA scoring champion",
+  "NBA 75th Anniversary Team",
+  "4x Olympic gold medalist (2012, 2016, 2020, 2024)"
+ ],
+ "related_articles": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kevin_Durant",
+  "https://www.basketball-reference.com/players/d/duranke01.html",
+  "https://commons.wikimedia.org/wiki/File:Golden_State_Warriors_Small_Forward_Kevin_Durant_(cropped).jpg",
+  "https://commons.wikimedia.org/wiki/File:Kevin_Durant_(Wizards_v._Warriors,_1-24-2019)_(cropped).jpg"
+ ],
+ "verified_on": "2026-12-29"
+}
