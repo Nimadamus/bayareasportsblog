@@ -6,8 +6,17 @@
   <description>Every Bay Area team, argued about properly. The 49ers, Warriors, Giants, A's and Sharks, written by a fan, not a network.</description>
   <language>en-us</language>
   <copyright>Copyright 2026 Bay Area Sports Blog</copyright>
-  <lastBuildDate>Tue, 29 Dec 2026 18:55:34 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 22:51:33 +0000</lastBuildDate>
   <atom:link href="https://bayareasportsblog.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Frank Gore Got Robbed by the Hall of Fame Class of 2027</title>
+    <link>https://bayareasportsblog.com/articles/frank-gore-hall-of-fame-snub-class-of-2027-49ers.html</link>
+    <guid isPermaLink="true">https://bayareasportsblog.com/articles/frank-gore-hall-of-fame-snub-class-of-2027-49ers.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <category>49ers</category>
+    <description>Sixteen thousand rushing yards, fourth all time in scrimmage yards, and Frank Gore got cut from the Hall of Fame Class of 2027 final 13. Canton blew it.</description>
+    <enclosure url="https://bayareasportsblog.com/assets/img/cards/frank-gore-hall-of-fame-snub-class-of-2027-49ers.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>The Warriors Traded Draymond Green for Anthony Davis. It’s About Time.</title>
     <link>https://bayareasportsblog.com/articles/warriors-anthony-davis-trade-draymond-green-end-of-an-era.html</link>
@@ -358,15 +367,6 @@
     <category>Warriors</category>
     <description>Steph Curry scored 41 with a record 16th 40 point game since turning 35, and the Warriors beat Orlando 126 to 119 in overtime for their seventh straight win.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/warriors-seven-straight-curry-41-magic-overtime.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>49ers All Time Leaders: Passing, Rushing, Receiving and More</title>
-    <link>https://bayareasportsblog.com/articles/49ers-all-time-leaders-records.html</link>
-    <guid isPermaLink="true">https://bayareasportsblog.com/articles/49ers-all-time-leaders-records.html</guid>
-    <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    <category>49ers</category>
-    <description>The 49ers all time leaders in passing, rushing, receiving, sacks, interceptions and points, with Purdy, Kittle and Bosa chasing the record book right now.</description>
-    <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-all-time-leaders-records.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
