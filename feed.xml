@@ -6,8 +6,17 @@
   <description>Every Bay Area team, argued about properly. The 49ers, Warriors, Giants, A's and Sharks, written by a fan, not a network.</description>
   <language>en-us</language>
   <copyright>Copyright 2026 Bay Area Sports Blog</copyright>
-  <lastBuildDate>Sun, 27 Dec 2026 23:00:45 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 18:55:34 +0000</lastBuildDate>
   <atom:link href="https://bayareasportsblog.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>The Warriors Traded Draymond Green for Anthony Davis. It’s About Time.</title>
+    <link>https://bayareasportsblog.com/articles/warriors-anthony-davis-trade-draymond-green-end-of-an-era.html</link>
+    <guid isPermaLink="true">https://bayareasportsblog.com/articles/warriors-anthony-davis-trade-draymond-green-end-of-an-era.html</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Warriors</category>
+    <description>Four rings, a punch the Warriors let slide and one unprotected pick in 2032. Golden State finally decided it could live without Draymond Green.</description>
+    <enclosure url="https://bayareasportsblog.com/assets/img/cards/hof-draymond-green.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Shanahan Sat on Three Timeouts and Let the Half Die</title>
     <link>https://bayareasportsblog.com/articles/shanahan-three-timeouts-clock-management-49ers-chiefs-halftime.html</link>
@@ -257,7 +266,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/athletics-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>A&amp;#x27;s</category>
-    <description>A&#39;s injury report for Sun, Dec 27: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
+    <description>A&#39;s injury report for Tue, Dec 29: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/athletics-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -275,7 +284,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/giants-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Giants</category>
-    <description>Giants injury report for Sun, Dec 27: Kenley Jansen (out), Rowan Wick (out) and 14 more. Status and expected return for each.</description>
+    <description>Giants injury report for Tue, Dec 29: Kenley Jansen (out), Rowan Wick (out) and 14 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/giants-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -284,7 +293,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/raiders-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Raiders</category>
-    <description>Raiders injury report for Sun, Dec 27: Maxx Crosby (out), Dont&#39;e Thornton Jr. (out) and 12 more. Status and expected return for each.</description>
+    <description>Raiders injury report for Tue, Dec 29: Tyler Linderbaum (out), Michael Mayer (questionable) and 11 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/raiders-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -293,7 +302,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/sharks-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Sharks</category>
-    <description>Sharks injury report for Sun, Dec 27: Michael Misa (day to day), Yaroslav Askarov (injured reserve) and 2 more. Status and expected return for each.</description>
+    <description>Sharks injury report for Tue, Dec 29: Michael Misa (day to day), Zack Ostapchuk (injured reserve) and 1 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/sharks-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -358,15 +367,6 @@
     <category>49ers</category>
     <description>The 49ers all time leaders in passing, rushing, receiving, sacks, interceptions and points, with Purdy, Kittle and Bosa chasing the record book right now.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-all-time-leaders-records.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Brandon Aiyuk Showed Up. He Still Won&#39;t Say He Wants to Be a 49er.</title>
-    <link>https://bayareasportsblog.com/articles/49ers-brandon-aiyuk-reinstatement-meeting-13-million.html</link>
-    <guid isPermaLink="true">https://bayareasportsblog.com/articles/49ers-brandon-aiyuk-reinstatement-meeting-13-million.html</guid>
-    <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    <category>49ers</category>
-    <description>Brandon Aiyuk met the 49ers with Drew Rosenhaus, wants reinstatement and owes about $13 million in bonus money. A fan on how weird this has gotten.</description>
-    <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-brandon-aiyuk-reinstatement-meeting-13-million.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>

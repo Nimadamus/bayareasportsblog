@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://bayareasportsblog.com/articles/49ers-mike-evans-deebo-samuel-out-chiefs-keenan-allen-watkins.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Bay Area Sports Blog</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>Mike Evans and Deebo Samuel Out vs. Chiefs: Who's Left</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://bayareasportsblog.com/articles/shanahan-three-timeouts-clock-management-49ers-chiefs-halftime.html</loc>
     <news:news>
       <news:publication>
@@ -21,6 +10,17 @@
       </news:publication>
       <news:publication_date>2026-12-27</news:publication_date>
       <news:title>Shanahan Sat on Three Timeouts and Let the Half Die</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bayareasportsblog.com/articles/warriors-anthony-davis-trade-draymond-green-end-of-an-era.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Bay Area Sports Blog</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>The Warriors Traded Draymond Green for Anthony Davis. It’s About Time.</news:title>
     </news:news>
   </url>
 </urlset>
