@@ -6,8 +6,17 @@
   <description>Every Bay Area team, argued about properly. The 49ers, Warriors, Giants, A's and Sharks, written by a fan, not a network.</description>
   <language>en-us</language>
   <copyright>Copyright 2026 Bay Area Sports Blog</copyright>
-  <lastBuildDate>Tue, 29 Dec 2026 22:51:33 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 04:52:22 +0000</lastBuildDate>
   <atom:link href="https://bayareasportsblog.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>McCaffrey Injury Puts the 49ers’ Red Zone Offense to the Test</title>
+    <link>https://bayareasportsblog.com/articles/49ers-christian-mccaffrey-kidney-injury-eagles-kaelon-black.html</link>
+    <guid isPermaLink="true">https://bayareasportsblog.com/articles/49ers-christian-mccaffrey-kidney-injury-eagles-kaelon-black.html</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>49ers</category>
+    <description>Christian McCaffrey is expected to miss Sunday’s Eagles game with a kidney issue. Kaelon Black can handle the carries. Who gets Brock Purdy’s throw at the 4?</description>
+    <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-christian-mccaffrey-kidney-injury-eagles-kaelon-black.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Frank Gore Got Robbed by the Hall of Fame Class of 2027</title>
     <link>https://bayareasportsblog.com/articles/frank-gore-hall-of-fame-snub-class-of-2027-49ers.html</link>
@@ -275,7 +284,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/athletics-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>A&amp;#x27;s</category>
-    <description>A&#39;s injury report for Tue, Dec 29: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
+    <description>A&#39;s injury report for Thu, Dec 31: Ryan Lasko (out), Leo De Vries (out) and 9 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/athletics-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -293,7 +302,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/giants-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Giants</category>
-    <description>Giants injury report for Tue, Dec 29: Kenley Jansen (out), Rowan Wick (out) and 14 more. Status and expected return for each.</description>
+    <description>Giants injury report for Thu, Dec 31: Kenley Jansen (out), Rowan Wick (out) and 14 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/giants-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -302,7 +311,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/raiders-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Raiders</category>
-    <description>Raiders injury report for Tue, Dec 29: Tyler Linderbaum (out), Michael Mayer (questionable) and 11 more. Status and expected return for each.</description>
+    <description>Raiders injury report for Thu, Dec 31: Ian Thomas (questionable), Mike Washington Jr. (questionable) and 12 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/raiders-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -311,7 +320,7 @@
     <guid isPermaLink="true">https://bayareasportsblog.com/articles/sharks-injury-report.html</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Sharks</category>
-    <description>Sharks injury report for Tue, Dec 29: Michael Misa (day to day), Zack Ostapchuk (injured reserve) and 1 more. Status and expected return for each.</description>
+    <description>Sharks injury report for Thu, Dec 31: Michael Misa (day to day), Yaroslav Askarov (injured reserve) and 1 more. Status and expected return for each.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/sharks-injury-report.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
@@ -358,15 +367,6 @@
     <category>49ers</category>
     <description>The Raiders play their first regular season game in the Bay Area since moving to Las Vegas, against the 6 and 1 Niners at Levi&#39;s. Why this one still hits home.</description>
     <enclosure url="https://bayareasportsblog.com/assets/img/cards/49ers-raiders-battle-of-the-bay-first-time-since-vegas.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Steph Curry Drops 41 in Overtime, and the Warriors Have Won Seven Straight</title>
-    <link>https://bayareasportsblog.com/articles/warriors-seven-straight-curry-41-magic-overtime.html</link>
-    <guid isPermaLink="true">https://bayareasportsblog.com/articles/warriors-seven-straight-curry-41-magic-overtime.html</guid>
-    <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Warriors</category>
-    <description>Steph Curry scored 41 with a record 16th 40 point game since turning 35, and the Warriors beat Orlando 126 to 119 in overtime for their seventh straight win.</description>
-    <enclosure url="https://bayareasportsblog.com/assets/img/cards/warriors-seven-straight-curry-41-magic-overtime.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
